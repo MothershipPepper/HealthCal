@@ -1,96 +1,94 @@
-
-  <!-- iOS Home Screen & PWA Meta Tags -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="HealthCal" />
-  <meta name="mobile-web-app-capable" content="yes" />
-  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
-  <meta name="format-detection" content="telephone=no" />
+  <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)" />
+  <title>HealthCal — Offline Health &amp; Habit Forecast</title>
 
-  <!-- Embedded SVG Favicon & Apple Touch Icon (Zero external URLs) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%235856D6'/%3E%3Cstop offset='100%25' stop-color='%23007AFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23g)'/%3E%3Crect x='34' y='44' width='112' height='102' rx='18' fill='none' stroke='%23fff' stroke-width='10'/%3E%3Cline x1='34' y1='76' x2='146' y2='76' stroke='%23fff' stroke-width='10'/%3E%3Cline x1='64' y1='32' x2='64' y2='54' stroke='%23fff' stroke-width='10' stroke-linecap='round'/%3E%3Cline x1='116' y1='32' x2='116' y2='54' stroke='%23fff' stroke-width='10' stroke-linecap='round'/%3E%3Ccircle cx='66' cy='102' r='7' fill='%2334C759'/%3E%3Ccircle cx='90' cy='102' r='7' fill='%235AC8FA'/%3E%3Ccircle cx='114' cy='102' r='7' fill='%23AF52DE'/%3E%3Ccircle cx='66' cy='124' r='7' fill='%23FF9500'/%3E%3Crect x='83' y='117' width='38' height='14' rx='7' fill='%23fff' fill-opacity='0.9'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%235856D6'/%3E%3Cstop offset='100%25' stop-color='%23007AFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' fill='url(%23g)'/%3E%3Crect x='34' y='44' width='112' height='102' rx='18' fill='none' stroke='%23fff' stroke-width='10'/%3E%3Cline x1='34' y1='76' x2='146' y2='76' stroke='%23fff' stroke-width='10'/%3E%3Cline x1='64' y1='32' x2='64' y2='54' stroke='%23fff' stroke-width='10' stroke-linecap='round'/%3E%3Cline x1='116' y1='32' x2='116' y2='54' stroke='%23fff' stroke-width='10' stroke-linecap='round'/%3E%3Ccircle cx='66' cy='102' r='7' fill='%2334C759'/%3E%3Ccircle cx='90' cy='102' r='7' fill='%235AC8FA'/%3E%3Ccircle cx='114' cy='102' r='7' fill='%23AF52DE'/%3E%3Ccircle cx='66' cy='124' r='7' fill='%23FF9500'/%3E%3Crect x='83' y='117' width='38' height='14' rx='7' fill='%23fff' fill-opacity='0.9'/%3E%3C/svg%3E" />
-
-  <!-- Embedded Inline Web App Manifest via Data URI -->
-  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22HealthCal%20%E2%80%94%20Health%20%26%20Habit%20Calendar%22%2C%22short_name%22%3A%22HealthCal%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f2f2f7%22%2C%22theme_color%22%3A%22%235856d6%22%2C%22orientation%22%3A%22portrait%22%7D" />
+  <!-- Inline SVG App Icon for iOS Home Screen -->
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23g)'/%3E%3Crect x='34' y='44' width='112' height='100' rx='18' fill='%23ffffff' fill-opacity='0.16' stroke='%23ffffff' stroke-width='6'/%3E%3Cpath d='M62 32v22M118 32v22M34 74h112' stroke='%23ffffff' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M58 106l18 16 44-34' fill='none' stroke='%23ffffff' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 
   <style>
     /* ==========================================================================
-       1. CSS Variables & iOS Design Tokens (Light / Dark Mode)
+       1. Design Tokens & Theme Variables (Light & Dark)
        ========================================================================== */
     :root {
-      --bg: #f2f2f7;
+      --bg: #f5f6f8;
       --bg-elevated: #ffffff;
-      --bg-subtle: #e9e9ef;
-      --bg-glass: rgba(242, 242, 247, 0.78);
-      --text: #111114;
-      --text-secondary: #63636a;
-      --text-tertiary: #8e8e93;
-      --border: rgba(60, 60, 67, 0.12);
-      --border-strong: rgba(60, 60, 67, 0.22);
-      --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.04), 0 0 0 0.5px rgba(0, 0, 0, 0.05);
-      --shadow-sheet: 0 -8px 32px rgba(0, 0, 0, 0.16);
-      --shadow-fab: 0 8px 24px rgba(88, 86, 214, 0.36);
+      --bg-subtle: #ebedf2;
+      --bg-input: #f1f3f6;
+      --text: #11141c;
+      --text-secondary: #5a6275;
+      --text-tertiary: #8c95a6;
+      --border: rgba(17, 20, 28, 0.08);
+      --border-strong: rgba(17, 20, 28, 0.16);
+      --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-sheet: 0 -10px 35px rgba(0, 0, 0, 0.16);
 
-      /* Accent & Semantic Colors */
-      --accent: #5856d6;
-      --accent-soft: rgba(88, 86, 214, 0.12);
-      --green: #34c759;
-      --green-soft: rgba(52, 199, 89, 0.15);
-      --teal: #00b894;
-      --teal-soft: rgba(0, 184, 148, 0.15);
-      --blue: #007aff;
-      --blue-soft: rgba(0, 122, 255, 0.14);
-      --purple: #af52de;
-      --purple-soft: rgba(175, 82, 222, 0.15);
-      --orange: #ff9500;
-      --orange-soft: rgba(255, 149, 0, 0.16);
-      --yellow: #eab308;
-      --yellow-soft: rgba(234, 179, 8, 0.18);
-      --red: #ff3b30;
-      --red-soft: rgba(255, 59, 48, 0.14);
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.12);
+      --green: #16a34a;
+      --green-soft: rgba(22, 163, 74, 0.13);
+      --blue: #2563eb;
+      --blue-soft: rgba(37, 99, 235, 0.13);
+      --purple: #9333ea;
+      --purple-soft: rgba(147, 51, 234, 0.13);
+      --teal: #0d9488;
+      --teal-soft: rgba(13, 148, 136, 0.13);
+      --orange: #ea580c;
+      --orange-soft: rgba(234, 88, 12, 0.13);
+      --red: #dc2626;
+      --red-soft: rgba(220, 38, 38, 0.12);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.14);
 
-      /* Safe Area Insets */
-      --sat: env(safe-area-inset-top, 0px);
-      --sab: env(safe-area-inset-bottom, 0px);
-      --sal: env(safe-area-inset-left, 0px);
-      --sar: env(safe-area-inset-right, 0px);
+      --radius-xl: 20px;
+      --radius-lg: 15px;
+      --radius-md: 12px;
+      --radius-sm: 9px;
 
-      --radius-sm: 10px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
-      --radius-xl: 24px;
-      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
     }
 
     html[data-theme="dark"] {
-      --bg: #000000;
-      --bg-elevated: #1c1c1e;
-      --bg-subtle: #2c2c2e;
-      --bg-glass: rgba(18, 18, 20, 0.78);
-      --text: #f5f5f7;
-      --text-secondary: #a1a1a6;
-      --text-tertiary: #6e6e73;
-      --border: rgba(255, 255, 255, 0.1);
-      --border-strong: rgba(255, 255, 255, 0.2);
-      --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.4), 0 0 0 0.5px rgba(255, 255, 255, 0.08);
-      --shadow-sheet: 0 -10px 40px rgba(0, 0, 0, 0.65);
-      --shadow-fab: 0 8px 28px rgba(88, 86, 214, 0.48);
+      --bg: #0b0d12;
+      --bg-elevated: #151923;
+      --bg-subtle: #1f2533;
+      --bg-input: #1b202c;
+      --text: #f3f5f9;
+      --text-secondary: #9ba3b4;
+      --text-tertiary: #687185;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.28);
+      --shadow-sheet: 0 -12px 40px rgba(0, 0, 0, 0.55);
 
-      --accent: #7a78f0;
-      --accent-soft: rgba(122, 120, 240, 0.2);
-      --green-soft: rgba(52, 199, 89, 0.2);
-      --teal-soft: rgba(0, 184, 148, 0.2);
-      --blue-soft: rgba(10, 132, 255, 0.22);
-      --purple-soft: rgba(191, 90, 242, 0.22);
-      --orange-soft: rgba(255, 159, 10, 0.22);
-      --yellow-soft: rgba(250, 204, 21, 0.2);
-      --red-soft: rgba(255, 69, 58, 0.2);
+      --accent: #6366f1;
+      --accent-soft: rgba(99, 102, 241, 0.18);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.18);
+      --blue: #3b82f6;
+      --blue-soft: rgba(59, 130, 246, 0.18);
+      --purple: #a855f7;
+      --purple-soft: rgba(168, 85, 247, 0.18);
+      --teal: #14b8a6;
+      --teal-soft: rgba(20, 184, 166, 0.18);
+      --orange: #f97316;
+      --orange-soft: rgba(249, 115, 22, 0.18);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.18);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.18);
     }
 
     /* ==========================================================================
-       2. Reset & iOS Native Feel
+       2. Reset & Base Typography
        ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
@@ -100,38 +98,27 @@
     html, body {
       margin: 0;
       padding: 0;
-      width: 100%;
-      min-height: 100%;
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+      font-size: 15px;
+      line-height: 1.42;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
       overscroll-behavior-y: none;
-      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    button, input, textarea, select {
+    button, input, textarea {
       font-family: inherit;
-      font-size: inherit;
       color: inherit;
-      touch-action: manipulation;
+      border: none;
+      background: none;
+      outline: none;
     }
 
     button {
       cursor: pointer;
-      border: none;
-      background: transparent;
-      padding: 0;
-    }
-
-    button:active {
-      opacity: 0.8;
-    }
-
-    svg {
-      display: block;
-      flex-shrink: 0;
+      user-select: none;
+      -webkit-user-select: none;
     }
 
     .hidden {
@@ -139,26 +126,22 @@
     }
 
     /* ==========================================================================
-       3. Frosted Glass Header
+       3. App Layout & Header
        ========================================================================== */
-    .app-header {
-      position: sticky;
-      top: 0;
-      z-index: 30;
-      background: var(--bg-glass);
-      backdrop-filter: blur(20px) saturate(180%);
-      -webkit-backdrop-filter: blur(20px) saturate(180%);
-      border-bottom: 0.5px solid var(--border);
-      padding: calc(var(--sat) + 10px) calc(var(--sar) + 16px) 10px calc(var(--sal) + 16px);
+    .app-shell {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: calc(12px + var(--safe-top)) 14px calc(92px + var(--safe-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
     }
 
-    .header-inner {
-      max-width: 760px;
-      margin: 0 auto;
+    .top-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
     }
 
     .brand {
@@ -168,278 +151,171 @@
     }
 
     .brand-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #5856d6, #007aff);
-      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent), var(--teal));
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 3px 10px rgba(88, 86, 214, 0.3);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
+      flex-shrink: 0;
     }
 
     .brand-title {
-      font-size: 17px;
-      font-weight: 700;
+      font-size: 18px;
+      font-weight: 800;
       letter-spacing: -0.02em;
-      line-height: 1.1;
+      margin: 0;
     }
 
     .brand-sub {
-      font-size: 11px;
-      font-weight: 500;
+      font-size: 11.5px;
       color: var(--text-tertiary);
-      margin-top: 1px;
+      font-weight: 500;
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
     }
 
     .icon-btn {
-      width: 40px;
-      height: 40px;
-      border-radius: 12px;
-      display: flex;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      display: inline-flex;
       align-items: center;
       justify-content: center;
       color: var(--text-secondary);
-      background: var(--bg-elevated);
       box-shadow: var(--shadow-card);
-      transition: transform 0.12s ease, background-color 0.2s ease;
+      transition: transform 0.12s ease;
     }
 
     .icon-btn:active {
-      transform: scale(0.92);
+      transform: scale(0.93);
     }
 
     /* ==========================================================================
-       4. Main Layout Container
+       4. Three-Tab Navigation Bar
        ========================================================================== */
-    .main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 16px calc(var(--sar) + 14px) calc(var(--sab) + 96px) calc(var(--sal) + 14px);
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
+    .view-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      padding: 4px;
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
     }
 
-    /* Fresh-start hint banner */
+    .view-tab-btn {
+      min-height: 38px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0 6px;
+      transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .view-tab-btn.active {
+      background: var(--bg-elevated);
+      color: var(--text);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    /* ==========================================================================
+       5. KPI Cards, Hints & Filter Pills
+       ========================================================================== */
     .hint-banner {
       background: var(--accent-soft);
-      border: 1px solid rgba(88, 86, 214, 0.22);
+      border: 1px solid rgba(79, 70, 229, 0.2);
       border-radius: var(--radius-md);
-      padding: 12px 14px;
+      padding: 10px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      font-size: 13px;
-      line-height: 1.35;
+      font-size: 12.5px;
       color: var(--text);
     }
 
-    .hint-banner strong {
-      color: var(--accent);
-    }
-
-    .hint-close {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--text-secondary);
-      flex-shrink: 0;
-    }
-
-    /* ==========================================================================
-       5. Monthly KPI Summary Cards
-       ========================================================================== */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 10px;
     }
 
-    @media (min-width: 640px) {
+    @media (min-width: 600px) {
       .kpi-grid {
         grid-template-columns: repeat(4, 1fr);
-        gap: 12px;
       }
     }
 
     .kpi-card {
       background: var(--bg-elevated);
       border-radius: var(--radius-lg);
-      padding: 14px;
+      padding: 12px 13px;
       box-shadow: var(--shadow-card);
+      border: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 4px;
     }
 
     .kpi-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-secondary);
-    }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 999px;
-      display: inline-block;
-    }
-
-    .kpi-value-row {
-      display: flex;
-      align-items: baseline;
-      gap: 5px;
-      flex-wrap: wrap;
-    }
-
-    .kpi-value {
-      font-size: 24px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-    }
-
-    .kpi-unit {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-tertiary);
-    }
-
-    .kpi-sub {
       font-size: 11.5px;
-      font-weight: 500;
+      font-weight: 700;
       color: var(--text-secondary);
     }
 
-    .meal-bar {
-      width: 100%;
-      height: 7px;
-      border-radius: 999px;
-      background: var(--bg-subtle);
-      overflow: hidden;
-      display: flex;
-      margin-top: 2px;
-    }
-
-    .meal-bar > div {
-      height: 100%;
-      transition: width 0.35s ease;
-    }
-
-    /* ==========================================================================
-       6. Calendar Card, Nav & Filter Pills
-       ========================================================================== */
-    .calendar-card {
-      background: var(--bg-elevated);
-      border-radius: var(--radius-xl);
-      box-shadow: var(--shadow-card);
-      overflow: hidden;
-    }
-
-    .cal-header {
-      padding: 16px 16px 12px;
-      border-bottom: 0.5px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .cal-nav-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .cal-title-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .cal-month-title {
-      margin: 0;
-      font-size: 19px;
-      font-weight: 700;
+    .kpi-val {
+      font-size: 21px;
+      font-weight: 800;
       letter-spacing: -0.02em;
     }
 
-    .today-pill {
-      padding: 5px 10px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      background: var(--accent-soft);
-      color: var(--accent);
-      min-height: 28px;
+    .kpi-sub {
+      font-size: 11px;
+      color: var(--text-tertiary);
+      font-weight: 500;
     }
 
-    .nav-btns {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .nav-btn {
-      width: 38px;
-      height: 38px;
-      border-radius: 11px;
-      background: var(--bg-subtle);
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.12s ease;
-    }
-
-    .nav-btn:active {
-      transform: scale(0.92);
-    }
-
-    /* Filter Pills Row */
     .filter-row {
       display: flex;
-      align-items: center;
-      gap: 7px;
+      gap: 6px;
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
       padding-bottom: 2px;
     }
+
     .filter-row::-webkit-scrollbar {
       display: none;
     }
 
     .filter-pill {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 13px;
-      min-height: 34px;
+      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 600;
+      font-size: 12px;
+      font-weight: 700;
       background: var(--bg-subtle);
       color: var(--text-secondary);
-      transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+      white-space: nowrap;
+      flex-shrink: 0;
+      min-height: 32px;
+      transition: background-color 0.15s ease, color 0.15s ease;
     }
 
     .filter-pill.active {
@@ -447,160 +323,149 @@
       color: var(--bg-elevated);
     }
 
-    .filter-pill:active {
-      transform: scale(0.95);
+    /* ==========================================================================
+       6. Calendar Card & Grid
+       ========================================================================== */
+    .card {
+      background: var(--bg-elevated);
+      border-radius: var(--radius-xl);
+      padding: 15px;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
 
-    /* Weekdays */
+    .cal-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cal-month-title {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .today-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      min-height: 32px;
+    }
+
     .weekdays {
       display: grid;
       grid-template-columns: repeat(7, 1fr);
       text-align: center;
       font-size: 11px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: var(--text-tertiary);
-      padding: 12px 10px 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
     }
 
-    /* Calendar Grid */
     .cal-grid {
       display: grid;
       grid-template-columns: repeat(7, 1fr);
       gap: 5px;
-      padding: 0 10px 14px;
-    }
-
-    @media (min-width: 640px) {
-      .cal-grid {
-        gap: 8px;
-        padding: 0 14px 16px;
-      }
     }
 
     .day-cell {
-      position: relative;
-      aspect-ratio: 1 / 1.18;
-      border-radius: 14px;
-      padding: 6px 4px;
+      aspect-ratio: 1 / 1.12;
+      min-height: 48px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 5px 4px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
-      background: var(--bg);
-      border: 1.5px solid transparent;
-      transition: transform 0.12s ease, background-color 0.18s ease, border-color 0.18s ease, opacity 0.2s ease;
-      user-select: none;
-    }
-
-    @media (min-width: 640px) {
-      .day-cell {
-        aspect-ratio: 1 / 0.92;
-        padding: 8px 6px;
-      }
+      position: relative;
+      transition: transform 0.1s ease, border-color 0.15s ease;
     }
 
     .day-cell:active {
-      transform: scale(0.93);
+      transform: scale(0.94);
+    }
+
+    .day-cell.empty {
+      background: transparent;
+      border-color: transparent;
+      pointer-events: none;
     }
 
     .day-cell.is-today {
-      background: var(--accent-soft);
-      border-color: var(--accent);
+      border: 2px solid var(--accent);
     }
 
-    .day-cell.is-selected {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 2px var(--accent-soft);
+    .day-cell.has-data {
+      background: var(--bg-elevated);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
     }
 
-    .day-cell.dimmed {
-      opacity: 0.34;
+    .day-cell.is-skip {
+      background: repeating-linear-gradient(
+        -45deg,
+        var(--bg),
+        var(--bg) 5px,
+        var(--bg-subtle) 5px,
+        var(--bg-subtle) 10px
+      );
     }
 
     .day-num {
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1;
-    }
-
-    .day-cell.is-today .day-num {
-      color: var(--accent);
-      font-weight: 800;
-    }
-
-    .day-indicators {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-end;
-      gap: 2px;
-      min-height: 18px;
-    }
-
-    .dot-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 3px;
-      max-width: 34px;
-    }
-
-    .mini-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 999px;
-    }
-
-    @media (min-width: 640px) {
-      .mini-dot {
-        width: 7px;
-        height: 7px;
-      }
-    }
-
-    .filter-badge {
-      font-size: 10px;
+      font-size: 12.5px;
       font-weight: 700;
       line-height: 1;
-      max-width: 100%;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
     }
 
-    /* Filter Highlight Colors */
-    .hl-h1 { background: #ff3b30; color: #fff; }
-    .hl-h2 { background: #ff7a00; color: #fff; }
-    .hl-h3 { background: #f5b400; color: #111; }
-    .hl-h4 { background: #4cd964; color: #0a2a10; }
-    .hl-h5 { background: #248a3d; color: #fff; }
-    .hl-sober { background: var(--green-soft); border-color: rgba(52, 199, 89, 0.45); color: #1b8736; }
-    html[data-theme="dark"] .hl-sober { color: #5ce07d; }
-    .hl-drank { background: var(--purple-soft); border-color: rgba(175, 82, 222, 0.5); color: #7e22a8; }
-    html[data-theme="dark"] .hl-drank { color: #d58aff; }
-    .hl-workout { background: var(--blue); color: #fff; }
-    .hl-home { background: var(--teal-soft); border-color: rgba(0, 184, 148, 0.5); color: #00735c; }
-    html[data-theme="dark"] .hl-home { color: #4ee3c2; }
-    .hl-both { background: var(--yellow-soft); border-color: rgba(234, 179, 8, 0.55); color: #8a6400; }
-    html[data-theme="dark"] .hl-both { color: #fde047; }
-    .hl-out { background: var(--orange-soft); border-color: rgba(255, 149, 0, 0.55); color: #9c5700; }
-    html[data-theme="dark"] .hl-out { color: #ffbe5c; }
-
-    /* Legend */
-    .cal-legend {
-      padding: 11px 14px;
-      background: var(--bg);
-      border-top: 0.5px solid var(--border);
+    .day-dots {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 8px 14px;
+      gap: 3px;
+      max-width: 100%;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .day-mini-tag {
+      font-size: 9px;
+      font-weight: 800;
+      line-height: 1;
+      padding: 2px 4px;
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+    }
+
+    .cal-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+      border-top: 1px solid var(--border);
       font-size: 11px;
-      font-weight: 500;
       color: var(--text-secondary);
     }
 
@@ -611,24 +476,432 @@
     }
 
     /* ==========================================================================
-       7. Floating Action Button (Quick Log Today)
+       7. Annual Heatmap Tab
+       ========================================================================== */
+    .hm-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .year-pills {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 3px;
+      border-radius: 10px;
+      gap: 3px;
+    }
+
+    .year-pill {
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      min-height: 30px;
+    }
+
+    .year-pill.active {
+      background: var(--bg-elevated);
+      color: var(--text);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .hm-stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .hm-stat-pill {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .hm-stat-val {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .hm-stat-lbl {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-tertiary);
+      margin-top: 2px;
+    }
+
+    .hm-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 6px;
+    }
+
+    .hm-inner {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 100%;
+    }
+
+    .hm-months {
+      display: grid;
+      gap: 3px;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-tertiary);
+      height: 14px;
+    }
+
+    .hm-body {
+      display: flex;
+      gap: 4px;
+    }
+
+    .hm-day-labels {
+      display: grid;
+      grid-template-rows: repeat(7, 12px);
+      gap: 3px;
+      width: 20px;
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--text-tertiary);
+      align-items: center;
+    }
+
+    .hm-weeks {
+      display: grid;
+      grid-auto-flow: column;
+      grid-template-rows: repeat(7, 12px);
+      grid-auto-columns: 12px;
+      gap: 3px;
+    }
+
+    .hm-tile {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--bg-subtle);
+      padding: 0;
+      transition: transform 0.1s ease;
+    }
+
+    .hm-tile.out-year {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .hm-tile.is-today-tile {
+      outline: 1.5px solid var(--accent);
+      outline-offset: 0.5px;
+    }
+
+    .hm-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+
+    .hm-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .hm-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 2.5px;
+      display: inline-block;
+    }
+
+    .hm-inspect {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    /* ==========================================================================
+       8. Insights, Predictive Regression & What-If Simulator
+       ========================================================================== */
+    .section-hdr {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .forecast-hero {
+      background: linear-gradient(135deg, var(--accent-soft), var(--teal-soft));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .forecast-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .forecast-metric {
+      background: var(--bg-elevated);
+      border-radius: 13px;
+      padding: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .forecast-big {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 600px) {
+      .sim-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .sim-control {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sim-label {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .sim-pills {
+      display: flex;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .sim-btn {
+      padding: 4px 8px;
+      border-radius: 7px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      flex: 1;
+      text-align: center;
+      min-height: 28px;
+    }
+
+    .sim-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .insights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .insights-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .insight-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .insight-box-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .delta-pill {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .delta-pos { background: var(--green-soft); color: var(--green); }
+    .delta-neg { background: var(--red-soft); color: var(--red); }
+    .delta-neutral { background: var(--bg-subtle); color: var(--text-secondary); }
+
+    .insight-compare {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    .insight-num {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: block;
+    }
+
+    .insight-desc {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      line-height: 1.35;
+    }
+
+    .weight-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .weight-name {
+      width: 115px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+
+    .weight-track {
+      flex: 1;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      overflow: hidden;
+      display: flex;
+    }
+
+    .weight-val {
+      width: 48px;
+      text-align: right;
+      font-weight: 800;
+      font-size: 11.5px;
+    }
+
+    .dow-bars {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      align-items: end;
+      height: 70px;
+      padding-top: 6px;
+    }
+
+    .dow-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      height: 100%;
+      justify-content: flex-end;
+    }
+
+    .dow-track {
+      width: 100%;
+      max-width: 24px;
+      height: 46px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+    }
+
+    .dow-fill {
+      width: 100%;
+      border-radius: 6px 6px 0 0;
+      transition: height 0.3s ease;
+    }
+
+    .dow-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-tertiary);
+    }
+
+    /* ==========================================================================
+       9. Floating Action Button & Bottom Sheets / Modals
        ========================================================================== */
     .fab {
       position: fixed;
-      right: calc(var(--sar) + 18px);
-      bottom: calc(var(--sab) + 18px);
-      z-index: 25;
-      height: 52px;
-      padding: 0 20px;
+      right: 18px;
+      bottom: calc(18px + var(--safe-bottom));
+      height: 50px;
+      padding: 0 18px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #5856d6, #007aff);
-      color: #fff;
-      font-size: 15px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 14px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      box-shadow: var(--shadow-fab);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.38);
+      z-index: 30;
       transition: transform 0.14s ease;
     }
 
@@ -636,375 +909,275 @@
       transform: scale(0.94);
     }
 
-    /* ==========================================================================
-       8. Bottom Sheet Drawer (Mobile) / Centered Modal (Desktop)
-       ========================================================================== */
     .overlay {
       position: fixed;
       inset: 0;
+      background: rgba(10, 12, 18, 0.56);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
       z-index: 50;
       display: flex;
       align-items: flex-end;
       justify-content: center;
-      background: rgba(0, 0, 0, 0.45);
-      backdrop-filter: blur(4px);
-      -webkit-backdrop-filter: blur(4px);
-      animation: fadeIn 0.18s ease-out;
     }
 
     @media (min-width: 640px) {
       .overlay {
         align-items: center;
-        padding: 20px;
+        padding: 16px;
       }
     }
 
     .sheet {
       width: 100%;
-      max-width: 460px;
-      max-height: 92vh;
+      max-width: 540px;
+      max-height: 90vh;
       background: var(--bg-elevated);
-      border-radius: 26px 26px 0 0;
+      border-radius: 24px 24px 0 0;
       box-shadow: var(--shadow-sheet);
       display: flex;
       flex-direction: column;
       overflow: hidden;
-      animation: slideUp 0.26s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     @media (min-width: 640px) {
       .sheet {
-        border-radius: 24px;
-        animation: popIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      }
-    }
-
-    .sheet-handle {
-      width: 38px;
-      height: 5px;
-      border-radius: 999px;
-      background: var(--border-strong);
-      margin: 10px auto 2px;
-    }
-
-    @media (min-width: 640px) {
-      .sheet-handle {
-        display: none;
+        border-radius: 22px;
       }
     }
 
     .sheet-header {
-      padding: 12px 18px 14px;
-      border-bottom: 0.5px solid var(--border);
+      padding: 16px 18px 12px;
+      border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      flex-shrink: 0;
     }
 
     .sheet-title {
+      font-size: 17px;
+      font-weight: 800;
       margin: 0;
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
     }
 
     .sheet-subtitle {
       font-size: 12px;
       color: var(--text-tertiary);
-      margin-top: 2px;
     }
 
     .sheet-body {
-      padding: 18px;
+      padding: 14px 18px;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 15px;
     }
 
     .sheet-footer {
-      padding: 12px 18px calc(var(--sab) + 14px);
-      border-top: 0.5px solid var(--border);
+      padding: 12px 18px calc(14px + var(--safe-bottom));
+      border-top: 1px solid var(--border);
       display: flex;
-      align-items: center;
       gap: 10px;
       background: var(--bg-elevated);
+      flex-shrink: 0;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
     }
 
     .field-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--text-secondary);
-      margin-bottom: 8px;
     }
 
-    .clear-link {
-      font-size: 12px;
-      font-weight: 600;
-      text-transform: none;
-      letter-spacing: 0;
-      color: var(--text-tertiary);
-    }
-
-    /* Rating Grid (1–5) */
-    .rating-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-    }
-
-    .choice-btn {
-      min-height: 46px;
-      border-radius: 13px;
-      border: 1.5px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 14px;
-      font-weight: 600;
+    .seg-row {
       display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 2px;
-      transition: transform 0.1s ease, border-color 0.15s ease, background-color 0.15s ease;
-    }
-
-    .choice-btn:active {
-      transform: scale(0.95);
-    }
-
-    .choice-btn.row-btn {
-      flex-direction: row;
-      gap: 7px;
-      padding: 0 12px;
-    }
-
-    .choice-btn .sub {
-      font-size: 10px;
-      font-weight: 500;
-      opacity: 0.78;
-    }
-
-    .two-col {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-    }
-
-    .three-col {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
-
-    .pill-wrap {
-      display: flex;
+      gap: 6px;
       flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 10px;
     }
 
-    .type-pill {
-      min-height: 36px;
-      padding: 0 14px;
-      border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: var(--bg);
-      font-size: 12.5px;
-      font-weight: 600;
+    .seg-btn {
+      flex: 1;
+      min-width: 54px;
+      min-height: 40px;
+      padding: 7px 10px;
+      border-radius: 11px;
+      background: var(--bg-subtle);
       color: var(--text-secondary);
-      transition: all 0.15s ease;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      border: 1.5px solid transparent;
+      transition: all 0.14s ease;
     }
 
-    .type-pill.active {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: #fff;
-    }
-
-    .note-input {
-      width: 100%;
-      min-height: 76px;
-      border-radius: 13px;
-      border: 1.5px solid var(--border);
-      background: var(--bg);
-      padding: 12px 14px;
-      font-size: 14px;
-      line-height: 1.4;
-      resize: none;
-      outline: none;
-      transition: border-color 0.15s ease;
-    }
-
-    .note-input:focus {
+    .seg-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
       border-color: var(--accent);
+    }
+
+    .seg-btn.active-green {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: var(--green);
+    }
+
+    .seg-btn.active-purple {
+      background: var(--purple-soft);
+      color: var(--purple);
+      border-color: var(--purple);
+    }
+
+    .seg-btn.active-blue {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: var(--blue);
+    }
+
+    .seg-btn.active-teal {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .seg-btn.active-orange {
+      background: var(--orange-soft);
+      color: var(--orange);
+      border-color: var(--orange);
+    }
+
+    .text-input, .textarea-input {
+      width: 100%;
+      background: var(--bg-input);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 12px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .textarea-input {
+      min-height: 68px;
+      resize: vertical;
     }
 
     .btn-primary {
       flex: 1;
-      min-height: 48px;
-      border-radius: 14px;
+      min-height: 44px;
+      border-radius: 12px;
       background: var(--accent);
-      color: #fff;
-      font-size: 15px;
+      color: #ffffff;
+      font-size: 14px;
       font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      transition: transform 0.12s ease;
-    }
-
-    .btn-primary:active {
-      transform: scale(0.98);
     }
 
     .btn-secondary {
-      min-height: 46px;
-      padding: 0 16px;
-      border-radius: 13px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 12px;
       background: var(--bg-subtle);
       color: var(--text);
-      font-size: 14px;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-    }
-
-    .btn-danger-ghost {
-      min-height: 48px;
-      padding: 0 16px;
-      border-radius: 14px;
-      background: var(--red-soft);
-      color: var(--red);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
     }
 
     .btn-danger {
-      min-height: 46px;
-      padding: 0 16px;
-      border-radius: 13px;
-      background: var(--red);
-      color: #fff;
-      font-size: 14px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 12px;
+      background: var(--red-soft);
+      color: var(--red);
+      font-size: 13.5px;
       font-weight: 700;
-      flex: 1;
     }
 
     .settings-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 14px;
-      border-radius: 14px;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
       background: var(--bg);
       border: 1px solid var(--border);
     }
 
-    /* Toast */
     .toast {
       position: fixed;
       left: 50%;
-      bottom: calc(var(--sab) + 84px);
-      transform: translateX(-50%);
-      z-index: 80;
-      padding: 10px 18px;
-      border-radius: 999px;
+      bottom: calc(80px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(16px);
       background: var(--text);
       color: var(--bg-elevated);
+      padding: 9px 16px;
+      border-radius: 999px;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 80;
       white-space: nowrap;
-      animation: fadeIn 0.18s ease-out;
     }
 
-    /* Animations */
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-    @keyframes slideUp {
-      from { transform: translateY(100%); }
-      to { transform: translateY(0); }
-    }
-    @keyframes popIn {
-      from { transform: scale(0.94); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
   </style>
 </head>
 <body>
-
-  <!-- Frosted Glass Header -->
-  <header class="app-header">
-    <div class="header-inner">
+  <main class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="4" width="18" height="18" rx="3"></rect>
             <line x1="16" y1="2" x2="16" y2="6"></line>
             <line x1="8" y1="2" x2="8" y2="6"></line>
             <line x1="3" y1="10" x2="21" y2="10"></line>
-            <circle cx="8.5" cy="14.5" r="1.2" fill="currentColor" stroke="none"></circle>
-            <circle cx="12" cy="14.5" r="1.2" fill="currentColor" stroke="none"></circle>
-            <circle cx="15.5" cy="14.5" r="1.2" fill="currentColor" stroke="none"></circle>
+            <path d="M8 15l2.5 2.5L16 12"></path>
           </svg>
         </div>
         <div>
-          <div class="brand-title">HealthCal</div>
-          <div class="brand-sub">Offline Habit Tracker</div>
+          <h1 class="brand-title">HealthCal</h1>
+          <div class="brand-sub" id="headerSub">Offline Habit &amp; Forecast Engine</div>
         </div>
       </div>
 
       <div class="header-actions">
-        <button id="btnTheme" class="icon-btn" aria-label="Toggle Light/Dark Mode">
-          <!-- Moon (light mode) -->
-          <svg id="iconMoon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-          <!-- Sun (dark mode) -->
-          <svg id="iconSun" class="hidden" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5"></circle>
-            <line x1="12" y1="1" x2="12" y2="3"></line>
-            <line x1="12" y1="21" x2="12" y2="23"></line>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-            <line x1="1" y1="12" x2="3" y2="12"></line>
-            <line x1="21" y1="12" x2="23" y2="12"></line>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        <button id="btnTheme" class="icon-btn" type="button" aria-label="Toggle Light or Dark Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
         </button>
-
-        <button id="btnSettings" class="icon-btn" aria-label="Open Settings">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button id="btnSettings" class="icon-btn" type="button" aria-label="Settings and Backup">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="3"></circle>
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"></path>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
           </svg>
         </button>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <!-- Main Content -->
-  <main class="main">
-
-    <!-- Empty-state tip banner -->
+    <!-- First-time Tip Banner -->
     <div id="hintBanner" class="hint-banner hidden">
-      <span><strong>Tap any day</strong> to log your energy, alcohol, workout, and meals. All data stays offline on your device.</span>
-      <button id="btnDismissHint" class="hint-close" aria-label="Dismiss tip">
+      <span><strong>Tap any day</strong> to log energy, sleep, hydration, stress, drinks, workouts &amp; meals. Everything saves offline on your iPhone.</span>
+      <button id="btnDismissHint" type="button" aria-label="Dismiss tip" style="padding: 4px;">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -1012,78 +1185,87 @@
       </button>
     </div>
 
-    <!-- Real-time Monthly KPI Summary Cards -->
-    <section class="kpi-grid" aria-label="Monthly summary">
-      <div class="kpi-card">
-        <div class="kpi-top">
-          <span>Avg Energy</span>
-          <span class="dot" style="background: var(--green)"></span>
-        </div>
-        <div class="kpi-value-row">
-          <span id="statAvgEnergy" class="kpi-value">—</span>
-          <span class="kpi-unit">/ 5</span>
-        </div>
-        <div id="statEnergyCount" class="kpi-sub">0 days rated</div>
-      </div>
+    <!-- Primary 3-Tab Switcher -->
+    <nav class="view-tabs" aria-label="Main Views">
+      <button id="tabCalendar" class="view-tab-btn active" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+        Calendar
+      </button>
+      <button id="tabHeatmap" class="view-tab-btn" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+        </svg>
+        Heatmap
+      </button>
+      <button id="tabInsights" class="view-tab-btn" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+        </svg>
+        Insights
+      </button>
+    </nav>
 
-      <div class="kpi-card">
-        <div class="kpi-top">
-          <span>Sober Days</span>
-          <span class="dot" style="background: var(--purple)"></span>
-        </div>
-        <div class="kpi-value-row">
-          <span id="statSober" class="kpi-value">0</span>
-          <span class="kpi-unit" id="statDrankUnit">/ 0 drank</span>
-        </div>
-        <div id="statSoberStreak" class="kpi-sub">Streak: 0d</div>
-      </div>
-
-      <div class="kpi-card">
-        <div class="kpi-top">
-          <span>Workouts</span>
-          <span class="dot" style="background: var(--blue)"></span>
-        </div>
-        <div class="kpi-value-row">
-          <span id="statWorkouts" class="kpi-value">0</span>
-          <span class="kpi-unit" id="statWorkoutPct">0%</span>
-        </div>
-        <div id="statWorkoutStreak" class="kpi-sub">Streak: 0d</div>
-      </div>
-
-      <div class="kpi-card">
-        <div class="kpi-top">
-          <span>Home vs Out</span>
-          <span class="dot" style="background: var(--orange)"></span>
-        </div>
-        <div class="kpi-value-row" style="justify-content: space-between; width: 100%;">
-          <span class="kpi-sub" style="color: var(--teal); font-weight: 700;">Home <span id="statHome">0</span></span>
-          <span class="kpi-sub" style="color: var(--orange); font-weight: 700;">Out <span id="statOut">0</span></span>
-        </div>
-        <div class="meal-bar">
-          <div id="barHome" style="width: 0%; background: var(--teal);"></div>
-          <div id="barBoth" style="width: 0%; background: var(--yellow);"></div>
-          <div id="barOut" style="width: 0%; background: var(--orange);"></div>
-        </div>
-        <div id="statMealRatio" class="kpi-sub">No meals logged</div>
-      </div>
-    </section>
-
-    <!-- Calendar Card -->
-    <section class="calendar-card" aria-label="Habit Calendar">
-      <div class="cal-header">
-        <div class="cal-nav-row">
-          <div class="cal-title-group">
-            <h2 id="monthTitle" class="cal-month-title">December 2026</h2>
-            <button id="btnToday" class="today-pill">Today</button>
+    <!-- ======================================================================
+         TAB 1: MONTHLY CALENDAR VIEW
+         ====================================================================== -->
+    <div id="viewCalendar" style="display: flex; flex-direction: column; gap: 14px;">
+      <!-- Monthly KPI Cards -->
+      <section class="kpi-grid" aria-label="Monthly Summary">
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span>Avg Energy</span>
+            <span class="dot" style="background: var(--green);"></span>
           </div>
-          <div class="nav-btns">
-            <button id="btnPrev" class="nav-btn" aria-label="Previous month">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <div id="kpiEnergy" class="kpi-val">—</div>
+          <div id="kpiEnergySub" class="kpi-sub">No ratings yet</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span>Sober Streak</span>
+            <span class="dot" style="background: var(--purple);"></span>
+          </div>
+          <div id="kpiSober" class="kpi-val">0d</div>
+          <div id="kpiSoberSub" class="kpi-sub">0 sober days this mo</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span>Workouts</span>
+            <span class="dot" style="background: var(--blue);"></span>
+          </div>
+          <div id="kpiWorkout" class="kpi-val">0</div>
+          <div id="kpiWorkoutSub" class="kpi-sub">0 mins logged</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <span>Ate Home</span>
+            <span class="dot" style="background: var(--teal);"></span>
+          </div>
+          <div id="kpiMeals" class="kpi-val">—</div>
+          <div id="kpiMealsSub" class="kpi-sub">No meals logged</div>
+        </div>
+      </section>
+
+      <!-- Calendar Card -->
+      <section class="card" aria-label="Habit Calendar">
+        <div class="cal-nav">
+          <h2 id="calMonthTitle" class="cal-month-title">December 2026</h2>
+          <div class="nav-group">
+            <button id="btnToday" type="button" class="today-pill">Today</button>
+            <button id="btnPrevMonth" type="button" class="icon-btn" style="width: 34px; height: 34px;" aria-label="Previous Month">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="15 18 9 12 15 6"></polyline>
               </svg>
             </button>
-            <button id="btnNext" class="nav-btn" aria-label="Next month">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <button id="btnNextMonth" type="button" class="icon-btn" style="width: 34px; height: 34px;" aria-label="Next Month">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="9 18 15 12 9 6"></polyline>
               </svg>
             </button>
@@ -1091,776 +1273,1754 @@
         </div>
 
         <!-- Metric Filter Pills -->
-        <div class="filter-row" role="tablist" aria-label="Filter metrics">
-          <button class="filter-pill active" data-filter="all">All</button>
-          <button class="filter-pill" data-filter="health">
-            <span class="dot" style="background: var(--green)"></span>Health
-          </button>
-          <button class="filter-pill" data-filter="alcohol">
-            <span class="dot" style="background: var(--purple)"></span>Alcohol
-          </button>
-          <button class="filter-pill" data-filter="workout">
-            <span class="dot" style="background: var(--blue)"></span>Workout
-          </button>
-          <button class="filter-pill" data-filter="meals">
-            <span class="dot" style="background: var(--orange)"></span>Meals
-          </button>
+        <div class="filter-row" role="tablist" aria-label="Calendar Filter">
+          <button type="button" class="filter-pill cal-filter active" data-filter="all">All Habits</button>
+          <button type="button" class="filter-pill cal-filter" data-filter="health">Energy</button>
+          <button type="button" class="filter-pill cal-filter" data-filter="sleep">Sleep 7h+</button>
+          <button type="button" class="filter-pill cal-filter" data-filter="alcohol">Alcohol</button>
+          <button type="button" class="filter-pill cal-filter" data-filter="workout">Workouts</button>
+          <button type="button" class="filter-pill cal-filter" data-filter="meals">Meals</button>
         </div>
-      </div>
 
-      <div class="weekdays">
-        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
-      </div>
+        <div class="weekdays">
+          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
 
-      <div id="calGrid" class="cal-grid"></div>
+        <div id="calGrid" class="cal-grid"></div>
 
-      <div class="cal-legend">
-        <span class="legend-item"><span class="dot" style="background: var(--green)"></span>Energy 1–5</span>
-        <span class="legend-item"><span class="dot" style="background: var(--blue)"></span>Workout</span>
-        <span class="legend-item"><span class="dot" style="background: var(--purple)"></span>Drank</span>
-        <span class="legend-item"><span class="dot" style="background: #5ce07d"></span>Sober</span>
-        <span class="legend-item"><span class="dot" style="background: var(--teal)"></span>Home</span>
-        <span class="legend-item"><span class="dot" style="background: var(--orange)"></span>Out</span>
-      </div>
-    </section>
+        <div class="cal-legend">
+          <span class="legend-item"><span class="dot" style="background: var(--green);"></span>Energy</span>
+          <span class="legend-item"><span class="dot" style="background: var(--blue);"></span>Workout</span>
+          <span class="legend-item"><span class="dot" style="background: var(--purple);"></span>Drank</span>
+          <span class="legend-item"><span class="dot" style="background: #22c55e;"></span>Sober</span>
+          <span class="legend-item"><span class="dot" style="background: var(--teal);"></span>Home</span>
+          <span class="legend-item"><span class="dot" style="background: var(--orange);"></span>Out</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================================================================
+         TAB 2: ANNUAL HEATMAP VIEW
+         ====================================================================== -->
+    <div id="viewHeatmap" class="hidden" style="display: flex; flex-direction: column; gap: 14px;">
+      <section class="card" aria-label="Annual Habit Heatmap">
+        <div class="hm-top-row">
+          <div>
+            <h2 class="cal-month-title">Annual Habit Heatmap</h2>
+            <div class="sheet-subtitle">Tap any tile to inspect or edit that day</div>
+          </div>
+          <div class="year-pills" role="group" aria-label="Select Year">
+            <button type="button" class="year-pill" data-year="2026">2026</button>
+            <button type="button" class="year-pill active" data-year="2027">2027</button>
+            <button type="button" class="year-pill" data-year="2028">2028</button>
+          </div>
+        </div>
+
+        <div class="filter-row" role="tablist" aria-label="Heatmap Metric">
+          <button type="button" class="filter-pill hm-metric active" data-hmetric="score">Wellness Score</button>
+          <button type="button" class="filter-pill hm-metric" data-hmetric="sober">Alcohol-Free</button>
+          <button type="button" class="filter-pill hm-metric" data-hmetric="workout">Workouts</button>
+          <button type="button" class="filter-pill hm-metric" data-hmetric="home">Ate Home</button>
+          <button type="button" class="filter-pill hm-metric" data-hmetric="sleep">Sleep 7h+</button>
+          <button type="button" class="filter-pill hm-metric" data-hmetric="energy">Energy (1-5)</button>
+        </div>
+
+        <div class="hm-stats-row">
+          <div class="hm-stat-pill">
+            <div id="hmActiveDays" class="hm-stat-val">0</div>
+            <div id="hmActiveLabel" class="hm-stat-lbl">Strong Days</div>
+          </div>
+          <div class="hm-stat-pill">
+            <div id="hmConsistency" class="hm-stat-val">0%</div>
+            <div class="hm-stat-lbl">Consistency</div>
+          </div>
+          <div class="hm-stat-pill">
+            <div id="hmLongestStreak" class="hm-stat-val">0d</div>
+            <div class="hm-stat-lbl">Longest Streak</div>
+          </div>
+        </div>
+
+        <div class="hm-scroll" id="hmScroll">
+          <div class="hm-inner">
+            <div class="hm-months" id="hmMonths"></div>
+            <div class="hm-body">
+              <div class="hm-day-labels">
+                <span></span><span>M</span><span></span><span>W</span><span></span><span>F</span><span></span>
+              </div>
+              <div class="hm-weeks" id="hmWeeks"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hm-footer">
+          <span>Rest/Travel skip days preserve streaks</span>
+          <div class="hm-legend" id="hmLegend"></div>
+        </div>
+
+        <div id="hmInspectBar" class="hm-inspect hidden">
+          <span id="hmInspectSummary" style="font-weight: 600;"></span>
+          <button type="button" id="btnHmEditDay" class="today-pill">Edit Day</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ======================================================================
+         TAB 3: INSIGHTS & PREDICTIVE STATISTICS VIEW
+         ====================================================================== -->
+    <div id="viewInsights" class="hidden" style="display: flex; flex-direction: column; gap: 14px;">
+      <!-- 1. Predictive Regression & What-If Simulator -->
+      <section class="card" aria-label="Predictive Readiness Forecast">
+        <div class="section-hdr">
+          <h2 class="section-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+            </svg>
+            Tomorrow's Readiness Forecast
+          </h2>
+          <span id="modelConfBadge" class="badge">Prior Model</span>
+        </div>
+
+        <div class="forecast-hero">
+          <div class="forecast-row">
+            <div class="forecast-metric">
+              <div class="kpi-top"><span>Predicted Energy</span><span>/ 5.0</span></div>
+              <div id="predEnergyVal" class="forecast-big" style="color: var(--green);">4.1</div>
+              <div id="predEnergySub" class="kpi-sub">Based on tonight's scenario</div>
+            </div>
+            <div class="forecast-metric">
+              <div class="kpi-top"><span>Workout Likelihood</span><span>%</span></div>
+              <div id="predWorkoutVal" class="forecast-big" style="color: var(--blue);">74%</div>
+              <div id="predWorkoutSub" class="kpi-sub">Next-day completion odds</div>
+            </div>
+          </div>
+
+          <div style="font-size: 12px; font-weight: 700; color: var(--text-secondary);">
+            Interactive "What-If" Simulator — Toggle tonight's choices:
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-control">
+              <span class="sim-label">Alcohol Tonight</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn active" data-sim="alcohol" data-val="0">0</button>
+                <button type="button" class="sim-btn" data-sim="alcohol" data-val="1">1-2</button>
+                <button type="button" class="sim-btn" data-sim="alcohol" data-val="2">3+</button>
+              </div>
+            </div>
+            <div class="sim-control">
+              <span class="sim-label">Sleep Hours</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn" data-sim="sleep" data-val="5.5">&lt;6h</button>
+                <button type="button" class="sim-btn" data-sim="sleep" data-val="6.5">6-7h</button>
+                <button type="button" class="sim-btn active" data-sim="sleep" data-val="7.5">7-8h</button>
+                <button type="button" class="sim-btn" data-sim="sleep" data-val="8.5">8+h</button>
+              </div>
+            </div>
+            <div class="sim-control">
+              <span class="sim-label">Hydration Goal</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn active" data-sim="water" data-val="1">Met</button>
+                <button type="button" class="sim-btn" data-sim="water" data-val="0">Low</button>
+              </div>
+            </div>
+            <div class="sim-control">
+              <span class="sim-label">Dinner</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn active" data-sim="meals" data-val="1">Home</button>
+                <button type="button" class="sim-btn" data-sim="meals" data-val="0">Out</button>
+              </div>
+            </div>
+            <div class="sim-control">
+              <span class="sim-label">Stress Level</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn active" data-sim="stress" data-val="2">Low (2)</button>
+                <button type="button" class="sim-btn" data-sim="stress" data-val="4">High (4)</button>
+              </div>
+            </div>
+            <div class="sim-control">
+              <span class="sim-label">Worked Out Today</span>
+              <div class="sim-pills">
+                <button type="button" class="sim-btn active" data-sim="workout" data-val="1">Yes</button>
+                <button type="button" class="sim-btn" data-sim="workout" data-val="0">Rest</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature Impact Weights -->
+        <div id="featureWeightsBox" class="insight-box"></div>
+      </section>
+
+      <!-- 2. Cause & Effect Correlations -->
+      <section class="card" aria-label="Cause and Effect Correlations">
+        <div class="section-hdr">
+          <h2 class="section-title">Cause &amp; Effect Correlations</h2>
+          <span id="corrSampleBadge" class="badge">0 days</span>
+        </div>
+        <div id="correlationsGrid" class="insights-grid"></div>
+      </section>
+
+      <!-- 3. 30-Day & 2027 Trajectory + Day-of-Week Vulnerability -->
+      <section class="card" aria-label="Trajectory and Weekly Triggers">
+        <div class="section-hdr">
+          <h2 class="section-title">30-Day &amp; 2027 Trajectory</h2>
+          <span class="badge">14d Rolling Pace</span>
+        </div>
+        <div id="trajectoryGrid" class="insights-grid"></div>
+        <div id="dowTriggerBox" class="insight-box"></div>
+      </section>
+    </div>
   </main>
 
-  <!-- Floating Action Button (Quick Log Today) -->
-  <button id="fabToday" class="fab" aria-label="Log today">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+  <!-- Floating Quick-Log Today Button -->
+  <button id="fabToday" class="fab" type="button" aria-label="Log Today">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
       <line x1="12" y1="5" x2="12" y2="19"></line>
       <line x1="5" y1="12" x2="19" y2="12"></line>
     </svg>
     Log Today
   </button>
 
-  <!-- Daily Entry Bottom Sheet / Modal -->
+  <!-- ========================================================================
+       DAILY QUICK-LOG DRAWER (Bottom Sheet)
+       ======================================================================== -->
   <div id="entryOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="sheetDateTitle">
-    <div class="sheet" id="entrySheet">
-      <div class="sheet-handle"></div>
+    <div class="sheet">
       <div class="sheet-header">
         <div>
           <h3 id="sheetDateTitle" class="sheet-title">Monday, Dec 28</h3>
-          <div id="sheetDateSub" class="sheet-subtitle">2026-12-28</div>
+          <div id="sheetDateSub" class="sheet-subtitle">Tap options below to log</div>
         </div>
-        <button id="btnCloseEntry" class="icon-btn" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
+        <div style="display: flex; align-items: center; gap: 6px;">
+          <button id="btnCopyYesterday" type="button" class="today-pill" title="Copy previous day">Copy Yesterday</button>
+          <button id="btnCloseEntry" type="button" class="icon-btn" style="width: 34px; height: 34px;" aria-label="Close">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
       </div>
 
       <div class="sheet-body">
         <!-- 1. Health / Energy Rating -->
-        <div>
+        <div class="field-group">
           <div class="field-label">
-            <span>Health / Energy (1–5)</span>
-            <button type="button" id="btnClearHealth" class="clear-link hidden">Clear</button>
+            <span>Health &amp; Energy Rating</span>
+            <span id="lblHealthHint" style="color: var(--text-tertiary);">1 = Low · 5 = Peak</span>
           </div>
-          <div class="rating-grid" id="healthGrid">
-            <button type="button" class="choice-btn" data-health="1"><span>1</span><span class="sub">Low</span></button>
-            <button type="button" class="choice-btn" data-health="2"><span>2</span><span class="sub">Meh</span></button>
-            <button type="button" class="choice-btn" data-health="3"><span>3</span><span class="sub">Okay</span></button>
-            <button type="button" class="choice-btn" data-health="4"><span>4</span><span class="sub">Good</span></button>
-            <button type="button" class="choice-btn" data-health="5"><span>5</span><span class="sub">Great</span></button>
-          </div>
-        </div>
-
-        <!-- 2. Alcohol -->
-        <div>
-          <div class="field-label"><span>Alcohol</span></div>
-          <div class="two-col">
-            <button type="button" id="btnAlcNone" class="choice-btn row-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              None (Sober)
-            </button>
-            <button type="button" id="btnAlcDrank" class="choice-btn row-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22h8M12 15v7M6 2h12l-1.5 9a4.5 4.5 0 0 1-9 0L6 2z"></path></svg>
-              Drank
-            </button>
+          <div class="seg-row" id="segHealth">
+            <button type="button" class="seg-btn" data-val="1">1</button>
+            <button type="button" class="seg-btn" data-val="2">2</button>
+            <button type="button" class="seg-btn" data-val="3">3</button>
+            <button type="button" class="seg-btn" data-val="4">4</button>
+            <button type="button" class="seg-btn" data-val="5">5</button>
           </div>
         </div>
 
-        <!-- 3. Workout -->
-        <div>
+        <!-- 2. Alcohol Intake (Granular 0 / 1-2 / 3+) -->
+        <div class="field-group">
+          <div class="field-label"><span>Alcohol Intake</span></div>
+          <div class="seg-row" id="segAlcohol">
+            <button type="button" class="seg-btn" data-val="none">0 Drinks</button>
+            <button type="button" class="seg-btn" data-val="light">1–2 Drinks</button>
+            <button type="button" class="seg-btn" data-val="drank">3+ Drinks</button>
+          </div>
+        </div>
+
+        <!-- 3. Workout + Type + Duration -->
+        <div class="field-group">
           <div class="field-label"><span>Workout</span></div>
-          <div class="two-col">
-            <button type="button" id="btnWorkYes" class="choice-btn row-btn">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"></path></svg>
-              Yes
-            </button>
-            <button type="button" id="btnWorkNo" class="choice-btn row-btn">
-              Rest Day
-            </button>
+          <div class="seg-row" id="segWorkout">
+            <button type="button" class="seg-btn" data-val="true">Worked Out</button>
+            <button type="button" class="seg-btn" data-val="false">Rest Day</button>
           </div>
-          <div id="workoutTypes" class="pill-wrap hidden">
-            <button type="button" class="type-pill" data-wtype="Lift">Lift</button>
-            <button type="button" class="type-pill" data-wtype="Run">Run</button>
-            <button type="button" class="type-pill" data-wtype="Walk">Walk</button>
-            <button type="button" class="type-pill" data-wtype="Sports">Sports</button>
-            <button type="button" class="type-pill" data-wtype="Mobility">Mobility</button>
-            <button type="button" class="type-pill" data-wtype="Other">Other</button>
-          </div>
-        </div>
-
-        <!-- 4. Meals -->
-        <div>
-          <div class="field-label"><span>Meals</span></div>
-          <div class="three-col">
-            <button type="button" class="choice-btn" data-meal="home">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 10v10h14V10"></path></svg>
-              <span class="sub" style="font-size: 11px; font-weight: 600;">Ate Home</span>
-            </button>
-            <button type="button" class="choice-btn" data-meal="out">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"></path></svg>
-              <span class="sub" style="font-size: 11px; font-weight: 600;">Ate Out</span>
-            </button>
-            <button type="button" class="choice-btn" data-meal="both">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v18"></path></svg>
-              <span class="sub" style="font-size: 11px; font-weight: 600;">Both</span>
-            </button>
+          <div id="workoutDetails" class="hidden" style="display: flex; flex-direction: column; gap: 8px; margin-top: 4px;">
+            <div class="seg-row" id="segWorkoutType">
+              <button type="button" class="seg-btn" data-val="Strength">Strength</button>
+              <button type="button" class="seg-btn" data-val="Cardio">Cardio</button>
+              <button type="button" class="seg-btn" data-val="HIIT">HIIT</button>
+              <button type="button" class="seg-btn" data-val="Walk/Run">Walk/Run</button>
+              <button type="button" class="seg-btn" data-val="Mobility">Mobility</button>
+              <button type="button" class="seg-btn" data-val="Sports">Sports</button>
+            </div>
+            <div class="seg-row" id="segWorkoutMins">
+              <button type="button" class="seg-btn" data-val="20">20m</button>
+              <button type="button" class="seg-btn" data-val="30">30m</button>
+              <button type="button" class="seg-btn" data-val="45">45m</button>
+              <button type="button" class="seg-btn" data-val="60">60m</button>
+              <button type="button" class="seg-btn" data-val="90">90m+</button>
+            </div>
           </div>
         </div>
 
-        <!-- 5. Notes -->
-        <div>
-          <div class="field-label"><span>Notes (Optional)</span></div>
-          <textarea id="noteInput" class="note-input" placeholder="Sleep, energy, cravings, wins..."></textarea>
+        <!-- 4. Meals: Home vs Out + Quality Tag -->
+        <div class="field-group">
+          <div class="field-label"><span>Meals (Home vs. Out)</span></div>
+          <div class="seg-row" id="segMeals">
+            <button type="button" class="seg-btn" data-val="home">Ate Home</button>
+            <button type="button" class="seg-btn" data-val="both">Mixed</button>
+            <button type="button" class="seg-btn" data-val="out">Ate Out</button>
+          </div>
+          <div class="seg-row" id="segMealQuality" style="margin-top: 4px;">
+            <button type="button" class="seg-btn" data-val="Home Cooked">Home Cooked</button>
+            <button type="button" class="seg-btn" data-val="High-Protein">High-Protein</button>
+            <button type="button" class="seg-btn" data-val="Takeout">Takeout</button>
+            <button type="button" class="seg-btn" data-val="Restaurant">Restaurant</button>
+          </div>
+        </div>
+
+        <!-- 5. Sleep Hours & Quality -->
+        <div class="field-group">
+          <div class="field-label"><span>Sleep Duration &amp; Quality</span></div>
+          <div class="seg-row" id="segSleepHours">
+            <button type="button" class="seg-btn" data-val="5.5">&lt;6h</button>
+            <button type="button" class="seg-btn" data-val="6.5">6–7h</button>
+            <button type="button" class="seg-btn" data-val="7.5">7–8h</button>
+            <button type="button" class="seg-btn" data-val="8.5">8+h</button>
+          </div>
+          <div class="seg-row" id="segSleepQuality" style="margin-top: 4px;">
+            <button type="button" class="seg-btn" data-val="1">Q1</button>
+            <button type="button" class="seg-btn" data-val="2">Q2</button>
+            <button type="button" class="seg-btn" data-val="3">Q3</button>
+            <button type="button" class="seg-btn" data-val="4">Q4</button>
+            <button type="button" class="seg-btn" data-val="5">Q5</button>
+          </div>
+        </div>
+
+        <!-- 6. Hydration & Stress -->
+        <div class="field-group">
+          <div class="field-label"><span>Hydration Goal &amp; Daily Stress</span></div>
+          <div class="seg-row" id="segHydration">
+            <button type="button" class="seg-btn" data-val="true">Water Goal Met</button>
+            <button type="button" class="seg-btn" data-val="false">Low Water</button>
+          </div>
+          <div class="seg-row" id="segStress" style="margin-top: 4px;">
+            <button type="button" class="seg-btn" data-val="1">Stress 1</button>
+            <button type="button" class="seg-btn" data-val="2">2</button>
+            <button type="button" class="seg-btn" data-val="3">3</button>
+            <button type="button" class="seg-btn" data-val="4">4</button>
+            <button type="button" class="seg-btn" data-val="5">5 (High)</button>
+          </div>
+        </div>
+
+        <!-- 7. Steps / Activity Tier -->
+        <div class="field-group">
+          <div class="field-label"><span>Daily Steps Tier</span></div>
+          <div class="seg-row" id="segSteps">
+            <button type="button" class="seg-btn" data-val="low">&lt;5k</button>
+            <button type="button" class="seg-btn" data-val="mid">5k–8k</button>
+            <button type="button" class="seg-btn" data-val="high">8k–10k</button>
+            <button type="button" class="seg-btn" data-val="peak">10k+</button>
+          </div>
+        </div>
+
+        <!-- 8. Forgiving Streak Tag (Rest / Travel / Sick) -->
+        <div class="field-group">
+          <div class="field-label">
+            <span>Streak Pause Tag</span>
+            <span style="color: var(--text-tertiary);">Pauses streaks without penalty</span>
+          </div>
+          <div class="seg-row" id="segSkipTag">
+            <button type="button" class="seg-btn" data-val="Rest">Rest</button>
+            <button type="button" class="seg-btn" data-val="Travel">Travel</button>
+            <button type="button" class="seg-btn" data-val="Sick">Sick</button>
+          </div>
+        </div>
+
+        <!-- 9. Daily Note -->
+        <div class="field-group">
+          <div class="field-label"><span>Notes</span></div>
+          <textarea id="noteInput" class="textarea-input" placeholder="How did you feel, what did you eat, or what triggered habits today?"></textarea>
         </div>
       </div>
 
       <div class="sheet-footer">
-        <button type="button" id="btnClearDay" class="btn-danger-ghost hidden">Clear Day</button>
-        <button type="button" id="btnSaveDay" class="btn-primary">Save Day</button>
+        <button id="btnClearDay" type="button" class="btn-danger">Clear</button>
+        <button id="btnSaveDay" type="button" class="btn-primary">Save Day</button>
       </div>
     </div>
   </div>
 
-  <!-- Settings Modal -->
+  <!-- ========================================================================
+       SETTINGS & BACKUP MODAL
+       ======================================================================== -->
   <div id="settingsOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-    <div class="sheet" id="settingsSheet">
-      <div class="sheet-handle"></div>
+    <div class="sheet">
       <div class="sheet-header">
         <div>
-          <h3 id="settingsTitle" class="sheet-title">Settings & Backup</h3>
-          <div class="sheet-subtitle">Stored offline on this device</div>
+          <h3 id="settingsTitle" class="sheet-title">Settings &amp; Offline Backup</h3>
+          <div class="sheet-subtitle">Data stored locally under health_calendar_v1</div>
         </div>
-        <button id="btnCloseSettings" class="icon-btn" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+        <button id="btnCloseSettings" type="button" class="icon-btn" style="width: 34px; height: 34px;" aria-label="Close Settings">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
         </button>
       </div>
 
-      <div class="sheet-body" style="gap: 12px;">
-        <!-- Theme Toggle -->
+      <div class="sheet-body">
         <div class="settings-row">
           <div>
-            <div style="font-size: 14px; font-weight: 600;">Appearance</div>
-            <div id="themeLabel" style="font-size: 12px; color: var(--text-tertiary);">Light Mode</div>
+            <div style="font-size: 14px; font-weight: 700;">Stored Entries</div>
+            <div id="lastBackupLabel" style="font-size: 12px; color: var(--text-tertiary);">Last backup: Not yet exported</div>
           </div>
-          <button id="btnThemeSettings" class="today-pill" style="min-height: 36px; padding: 0 14px;">Switch Theme</button>
+          <span class="badge" id="entryCountBadge">0 days</span>
         </div>
 
-        <!-- Export JSON -->
-        <button id="btnExport" class="btn-secondary">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Export Data (JSON)
-        </button>
-
-        <!-- Copy JSON Fallback -->
-        <button id="btnCopyJson" class="btn-secondary">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-          Copy JSON Backup
-        </button>
-
-        <!-- Import JSON File -->
-        <label class="btn-secondary" style="cursor: pointer;">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
-          Import JSON File
-          <input type="file" id="inputImportFile" accept="application/json,.json" class="hidden" />
-        </label>
-
-        <!-- Paste JSON Import -->
-        <div>
-          <textarea id="pasteJsonInput" class="note-input" style="min-height: 64px; font-size: 12px;" placeholder="Or paste JSON backup text here..."></textarea>
-          <button id="btnImportPaste" class="btn-secondary" style="margin-top: 8px;">Import Pasted JSON</button>
+        <div class="settings-row">
+          <div>
+            <div style="font-size: 14px; font-weight: 700;">Appearance</div>
+            <div style="font-size: 12px; color: var(--text-tertiary);">Switch light or dark theme</div>
+          </div>
+          <button id="btnThemeSettings" type="button" class="btn-secondary">Toggle Theme</button>
         </div>
 
-        <!-- Clear All Data -->
-        <button id="btnOpenConfirmClear" class="btn-danger-ghost" style="width: 100%; margin-top: 6px;">
-          Clear All Data
-        </button>
+        <div class="settings-row">
+          <div>
+            <div style="font-size: 14px; font-weight: 700;">Export JSON Backup</div>
+            <div style="font-size: 12px; color: var(--text-tertiary);">Save to iCloud Drive or copy text</div>
+          </div>
+          <div style="display: flex; gap: 6px;">
+            <button id="btnCopyJson" type="button" class="btn-secondary">Copy</button>
+            <button id="btnExportJson" type="button" class="btn-primary" style="padding: 0 14px;">Export</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label"><span>Restore / Merge JSON Backup</span></div>
+          <input id="fileImportInput" type="file" accept=".json,application/json" class="text-input" />
+          <textarea id="pasteJsonInput" class="textarea-input" placeholder="Or paste exported JSON here..."></textarea>
+          <button id="btnImportPaste" type="button" class="btn-secondary">Merge Pasted JSON</button>
+        </div>
+
+        <div class="settings-row">
+          <div>
+            <div style="font-size: 14px; font-weight: 700; color: var(--red);">Reset All Data</div>
+            <div style="font-size: 12px; color: var(--text-tertiary);">Permanently delete local entries</div>
+          </div>
+          <button id="btnAskReset" type="button" class="btn-danger">Reset</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- In-App Confirmation Modal (No browser alert/confirm) -->
-  <div id="confirmOverlay" class="overlay hidden" role="dialog" aria-modal="true">
-    <div class="sheet" style="max-width: 360px;">
-      <div class="sheet-handle"></div>
+  <!-- Custom Reset Confirmation Modal (No browser confirm/alert) -->
+  <div id="confirmOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="sheet" style="max-width: 400px;">
       <div class="sheet-header">
-        <h3 class="sheet-title">Clear All Data?</h3>
+        <h3 id="confirmTitle" class="sheet-title">Delete All Stored Logs?</h3>
       </div>
       <div class="sheet-body">
-        <p style="margin: 0; font-size: 14px; line-height: 1.45; color: var(--text-secondary);">
-          This will permanently erase every saved log from this device. Export a JSON backup first if you want to keep a copy.
+        <p style="margin: 0; font-size: 13.5px; color: var(--text-secondary);">
+          This will erase all entries in <strong>health_calendar_v1</strong> on this device. Export a JSON backup first if you want to keep your history.
         </p>
       </div>
       <div class="sheet-footer">
-        <button id="btnCancelClear" class="btn-secondary" style="flex: 1;">Cancel</button>
-        <button id="btnConfirmClear" class="btn-danger">Delete All</button>
+        <button id="btnCancelReset" type="button" class="btn-secondary" style="flex: 1;">Cancel</button>
+        <button id="btnConfirmReset" type="button" class="btn-danger" style="flex: 1;">Delete Everything</button>
       </div>
     </div>
   </div>
 
-  <!-- Toast Message -->
-  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite">Saved</div>
 
   <script>
     (function () {
       'use strict';
 
-      const STORAGE_KEY = 'health_calendar_v1';
-      const THEME_KEY = 'health_calendar_theme';
-      const HINT_KEY = 'health_calendar_hint_dismissed';
+      var STORAGE_KEY = 'health_calendar_v1';
+      var THEME_KEY = 'health_calendar_theme';
+      var HINT_KEY = 'health_calendar_hint_dismissed';
+      var BACKUP_KEY = 'health_calendar_last_backup';
 
-      const now = new Date();
-      const todayKey = toKey(now.getFullYear(), now.getMonth(), now.getDate());
+      function pad(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
 
-      let state = {
-        year: now.getFullYear(),
-        month: now.getMonth(),
-        filter: 'all', // all | health | alcohol | workout | meals
-        selectedKey: null,
-        entries: loadEntries(),
-        draft: emptyDraft(),
-      };
+      function toKey(y, m, d) {
+        return y + '-' + pad(m + 1) + '-' + pad(d);
+      }
 
-      const $ = (id) => document.getElementById(id);
-
-      function pad(n) { return String(n).padStart(2, '0'); }
-      function toKey(y, m, d) { return `${y}-${pad(m + 1)}-${pad(d)}`; }
       function fromKey(key) {
-        const p = key.split('-').map(Number);
-        return new Date(p[0], p[1] - 1, p[2]);
+        var parts = String(key).split('-');
+        return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      }
+
+      function shiftKey(key, deltaDays) {
+        var d = fromKey(key);
+        d.setDate(d.getDate() + deltaDays);
+        return toKey(d.getFullYear(), d.getMonth(), d.getDate());
+      }
+
+      function $(id) {
+        return document.getElementById(id);
+      }
+
+      // Normalize legacy and extended entry fields safely
+      function normalizeEntry(raw) {
+        if (!raw || typeof raw !== 'object') return null;
+        var alcohol = raw.alcohol;
+        if (alcohol === true) alcohol = 'drank';
+        if (alcohol === false) alcohol = 'none';
+        if (alcohol !== 'none' && alcohol !== 'light' && alcohol !== 'drank') {
+          alcohol = null;
+        }
+
+        var workout = raw.workout;
+        if (workout !== true && workout !== false) workout = null;
+
+        var meals = raw.meals;
+        if (meals !== 'home' && meals !== 'both' && meals !== 'out') meals = null;
+
+        return {
+          health: typeof raw.health === 'number' ? raw.health : null,
+          alcohol: alcohol,
+          workout: workout,
+          workoutType: typeof raw.workoutType === 'string' ? raw.workoutType : '',
+          workoutMins: typeof raw.workoutMins === 'number' ? raw.workoutMins : null,
+          meals: meals,
+          mealQuality: typeof raw.mealQuality === 'string' ? raw.mealQuality : '',
+          sleepHours: typeof raw.sleepHours === 'number' ? raw.sleepHours : null,
+          sleepQuality: typeof raw.sleepQuality === 'number' ? raw.sleepQuality : null,
+          hydration: raw.hydration === true || raw.hydration === false ? raw.hydration : null,
+          stress: typeof raw.stress === 'number' ? raw.stress : null,
+          steps: typeof raw.steps === 'string' ? raw.steps : '',
+          skipTag: typeof raw.skipTag === 'string' ? raw.skipTag : '',
+          note: typeof raw.note === 'string' ? raw.note : ''
+        };
       }
 
       function emptyDraft() {
-        return { health: null, alcohol: null, workout: null, workoutType: '', meals: null, note: '' };
+        return {
+          health: null,
+          alcohol: null,
+          workout: null,
+          workoutType: '',
+          workoutMins: null,
+          meals: null,
+          mealQuality: '',
+          sleepHours: null,
+          sleepQuality: null,
+          hydration: null,
+          stress: null,
+          steps: '',
+          skipTag: '',
+          note: ''
+        };
       }
 
-      function loadEntries() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          const parsed = raw ? JSON.parse(raw) : {};
-          return (parsed && typeof parsed === 'object') ? parsed : {};
-        } catch (_) {
-          return {};
-        }
-      }
+      function startApp() {
+        var now = new Date();
+        var todayKey = toKey(now.getFullYear(), now.getMonth(), now.getDate());
 
-      function saveEntries() {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.entries));
-        } catch (_) {
-          showToast('Storage full — export a backup');
-        }
-      }
+        var state = {
+          view: 'calendar',
+          year: now.getFullYear(),
+          month: now.getMonth(),
+          filter: 'all',
+          hmYear: now.getFullYear() >= 2026 && now.getFullYear() <= 2028 ? now.getFullYear() : 2027,
+          hmMetric: 'score',
+          hmInspectedKey: null,
+          selectedKey: null,
+          entries: {},
+          draft: emptyDraft(),
+          sim: {
+            alcohol: 0,
+            sleep: 7.5,
+            water: 1,
+            meals: 1,
+            stress: 2,
+            workout: 1
+          }
+        };
 
-      let toastTimer = null;
-      function showToast(msg) {
-        const el = $('toast');
-        el.textContent = msg;
-        el.classList.remove('hidden');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => el.classList.add('hidden'), 2200);
-      }
-
-      /* ---------------- Theme ---------------- */
-      function applyTheme(mode) {
-        document.documentElement.setAttribute('data-theme', mode);
-        $('iconMoon').classList.toggle('hidden', mode === 'dark');
-        $('iconSun').classList.toggle('hidden', mode !== 'dark');
-        $('themeLabel').textContent = mode === 'dark' ? 'Dark Mode' : 'Light Mode';
-        try { localStorage.setItem(THEME_KEY, mode); } catch (_) {}
-      }
-
-      function initTheme() {
-        let saved = null;
-        try { saved = localStorage.getItem(THEME_KEY); } catch (_) {}
-        if (saved === 'dark' || saved === 'light') {
-          applyTheme(saved);
-        } else {
-          const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          applyTheme(prefersDark ? 'dark' : 'light');
-        }
-      }
-
-      function toggleTheme() {
-        const current = document.documentElement.getAttribute('data-theme');
-        applyTheme(current === 'dark' ? 'light' : 'dark');
-      }
-
-      /* ---------------- Streaks & KPIs ---------------- */
-      function getStreak(fn) {
-        let streak = 0;
-        const d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-        const todayEntry = state.entries[todayKey];
-        if (!todayEntry || !fn(todayEntry)) d.setDate(d.getDate() - 1);
-
-        while (true) {
-          const k = toKey(d.getFullYear(), d.getMonth(), d.getDate());
-          const e = state.entries[k];
-          if (e && fn(e)) {
-            streak++;
-            d.setDate(d.getDate() - 1);
-          } else {
-            break;
+        function loadEntries() {
+          try {
+            var raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) return {};
+            var parsed = JSON.parse(raw);
+            if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return {};
+            var out = {};
+            var keys = Object.keys(parsed);
+            for (var i = 0; i < keys.length; i++) {
+              var norm = normalizeEntry(parsed[keys[i]]);
+              if (norm) out[keys[i]] = norm;
+            }
+            return out;
+          } catch (e) {
+            return {};
           }
         }
-        return streak;
-      }
 
-      function updateKPIs() {
-        const daysInMonth = new Date(state.year, state.month + 1, 0).getDate();
-        const isCurrentMonth = (state.year === now.getFullYear() && state.month === now.getMonth());
-        const elapsed = isCurrentMonth ? now.getDate() : daysInMonth;
-
-        let eSum = 0, eCount = 0;
-        let sober = 0, drank = 0;
-        let workouts = 0;
-        let home = 0, out = 0, both = 0;
-
-        for (let d = 1; d <= daysInMonth; d++) {
-          const e = state.entries[toKey(state.year, state.month, d)];
-          if (!e) continue;
-          if (typeof e.health === 'number') { eSum += e.health; eCount++; }
-          if (e.alcohol === 'none') sober++;
-          if (e.alcohol === 'drank') drank++;
-          if (e.workout === true) workouts++;
-          if (e.meals === 'home') home++;
-          if (e.meals === 'out') out++;
-          if (e.meals === 'both') both++;
+        function saveEntries() {
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(state.entries));
+          } catch (e) {
+            showToast('Storage full - export JSON backup');
+          }
         }
 
-        $('statAvgEnergy').textContent = eCount ? (eSum / eCount).toFixed(1) : '—';
-        $('statEnergyCount').textContent = `${eCount} ${eCount === 1 ? 'day' : 'days'} rated`;
+        state.entries = loadEntries();
 
-        $('statSober').textContent = sober;
-        $('statDrankUnit').textContent = `/ ${drank} drank`;
-        $('statSoberStreak').textContent = `Streak: ${getStreak(e => e.alcohol === 'none')}d`;
-
-        $('statWorkouts').textContent = workouts;
-        $('statWorkoutPct').textContent = elapsed ? `${Math.round((workouts / elapsed) * 100)}%` : '0%';
-        $('statWorkoutStreak').textContent = `Streak: ${getStreak(e => e.workout === true)}d`;
-
-        $('statHome').textContent = home;
-        $('statOut').textContent = out;
-        const totalMeals = home + out + both;
-        if (totalMeals > 0) {
-          $('barHome').style.width = `${(home / totalMeals) * 100}%`;
-          $('barBoth').style.width = `${(both / totalMeals) * 100}%`;
-          $('barOut').style.width = `${(out / totalMeals) * 100}%`;
-          const homePct = Math.round(((home + both * 0.5) / totalMeals) * 100);
-          $('statMealRatio').textContent = `${homePct}% home-cooked`;
-        } else {
-          $('barHome').style.width = '0%';
-          $('barBoth').style.width = '0%';
-          $('barOut').style.width = '0%';
-          $('statMealRatio').textContent = 'No meals logged';
-        }
-      }
-
-      function healthColorHex(score) {
-        return { 1: '#ff3b30', 2: '#ff7a00', 3: '#f5b400', 4: '#4cd964', 5: '#248a3d' }[score] || '#8e8e93';
-      }
-
-      /* ---------------- Calendar Render ---------------- */
-      function renderCalendar() {
-        const first = new Date(state.year, state.month, 1);
-        $('monthTitle').textContent = first.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-
-        const startDay = first.getDay();
-        const daysInMonth = new Date(state.year, state.month + 1, 0).getDate();
-        const grid = $('calGrid');
-        grid.innerHTML = '';
-
-        for (let i = 0; i < startDay; i++) {
-          const empty = document.createElement('div');
-          grid.appendChild(empty);
+        var toastTimer = null;
+        function showToast(msg) {
+          var el = $('toast');
+          if (!el) return;
+          el.textContent = msg;
+          el.classList.add('show');
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            el.classList.remove('show');
+          }, 2200);
         }
 
-        const f = state.filter;
+        function initTheme() {
+          try {
+            var saved = localStorage.getItem(THEME_KEY);
+            if (saved === 'dark' || saved === 'light') {
+              document.documentElement.setAttribute('data-theme', saved);
+            } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+              document.documentElement.setAttribute('data-theme', 'dark');
+            }
+          } catch (e) {}
+        }
 
-        for (let d = 1; d <= daysInMonth; d++) {
-          const key = toKey(state.year, state.month, d);
-          const e = state.entries[key];
-          const cell = document.createElement('button');
-          cell.type = 'button';
-          cell.className = 'day-cell';
+        function toggleTheme() {
+          var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+          var next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          try {
+            localStorage.setItem(THEME_KEY, next);
+          } catch (e) {}
+        }
 
-          if (key === todayKey) cell.classList.add('is-today');
-          if (key === state.selectedKey) cell.classList.add('is-selected');
+        function updateBackupLabel() {
+          var count = Object.keys(state.entries).length;
+          if ($('entryCountBadge')) {
+            $('entryCountBadge').textContent = count + (count === 1 ? ' day' : ' days');
+          }
+          var last = null;
+          try {
+            last = localStorage.getItem(BACKUP_KEY);
+          } catch (e) {}
+          if ($('lastBackupLabel')) {
+            $('lastBackupLabel').textContent = last ? 'Last backup: ' + last : 'Last backup: Not yet exported';
+          }
+        }
 
-          let dimmed = false;
-          if (f !== 'all') {
-            if (!e) {
-              dimmed = true;
-            } else if (f === 'health') {
-              if (e.health) cell.classList.add(`hl-h${e.health}`);
-              else dimmed = true;
-            } else if (f === 'alcohol') {
-              if (e.alcohol === 'none') cell.classList.add('hl-sober');
-              else if (e.alcohol === 'drank') cell.classList.add('hl-drank');
-              else dimmed = true;
-            } else if (f === 'workout') {
-              if (e.workout === true) cell.classList.add('hl-workout');
-              else dimmed = true;
-            } else if (f === 'meals') {
-              if (e.meals === 'home') cell.classList.add('hl-home');
-              else if (e.meals === 'out') cell.classList.add('hl-out');
-              else if (e.meals === 'both') cell.classList.add('hl-both');
-              else dimmed = true;
+        function healthColor(score) {
+          var map = { 1: '#dc2626', 2: '#ea580c', 3: '#d97706', 4: '#16a34a', 5: '#15803d' };
+          return map[score] || '#8c95a6';
+        }
+
+        /* ====================================================================
+           Monthly KPIs & Calendar Rendering
+           ==================================================================== */
+        function updateMonthlyKPIs() {
+          var prefix = state.year + '-' + pad(state.month + 1) + '-';
+          var keys = Object.keys(state.entries).filter(function (k) {
+            return k.indexOf(prefix) === 0;
+          });
+
+          var energySum = 0, energyN = 0;
+          var soberMonth = 0;
+          var workouts = 0, workoutMins = 0;
+          var homeMeals = 0, mealDays = 0;
+
+          for (var i = 0; i < keys.length; i++) {
+            var e = state.entries[keys[i]];
+            if (!e) continue;
+            if (typeof e.health === 'number') {
+              energySum += e.health;
+              energyN++;
+            }
+            if (e.alcohol === 'none') soberMonth++;
+            if (e.workout === true) {
+              workouts++;
+              workoutMins += e.workoutMins || 30;
+            }
+            if (e.meals === 'home' || e.meals === 'both' || e.meals === 'out') {
+              mealDays++;
+              if (e.meals === 'home') homeMeals++;
+              else if (e.meals === 'both') homeMeals += 0.5;
             }
           }
-          if (dimmed) cell.classList.add('dimmed');
 
-          const num = document.createElement('span');
-          num.className = 'day-num';
-          num.textContent = d;
-          cell.appendChild(num);
-
-          const ind = document.createElement('div');
-          ind.className = 'day-indicators';
-
-          if (e) {
-            if (f === 'all') {
-              const row = document.createElement('div');
-              row.className = 'dot-row';
-              if (e.health) row.appendChild(makeDot(healthColorHex(e.health)));
-              if (e.workout === true) row.appendChild(makeDot('#007aff'));
-              if (e.alcohol === 'drank') row.appendChild(makeDot('#af52de'));
-              else if (e.alcohol === 'none') row.appendChild(makeDot('#5ce07d'));
-              if (e.meals === 'home') row.appendChild(makeDot('#00b894'));
-              else if (e.meals === 'out') row.appendChild(makeDot('#ff9500'));
-              else if (e.meals === 'both') row.appendChild(makeDot('#eab308'));
-              ind.appendChild(row);
+          // Calculate active sober streak up to today (skip tags pause streak without breaking)
+          var streak = 0;
+          var cursor = todayKey;
+          for (var s = 0; s < 365; s++) {
+            var curEntry = state.entries[cursor];
+            if (!curEntry) {
+              if (cursor === todayKey) {
+                cursor = shiftKey(cursor, -1);
+                continue;
+              }
+              break;
+            }
+            if (curEntry.alcohol === 'none') {
+              streak++;
+            } else if (curEntry.skipTag) {
+              // Pause streak on Rest/Travel/Sick
             } else {
-              const badge = document.createElement('span');
-              badge.className = 'filter-badge';
-              if (f === 'health' && e.health) badge.textContent = `${e.health}/5`;
-              if (f === 'alcohol' && e.alcohol) badge.textContent = e.alcohol === 'none' ? 'Sober' : 'Drank';
-              if (f === 'workout' && e.workout === true) badge.textContent = e.workoutType || 'Yes';
-              if (f === 'meals' && e.meals) badge.textContent = e.meals === 'home' ? 'Home' : e.meals === 'out' ? 'Out' : 'Both';
-              ind.appendChild(badge);
+              break;
+            }
+            cursor = shiftKey(cursor, -1);
+          }
+
+          $('kpiEnergy').textContent = energyN ? (energySum / energyN).toFixed(1) : '—';
+          $('kpiEnergySub').textContent = energyN ? energyN + ' days rated' : 'No ratings yet';
+
+          $('kpiSober').textContent = streak + 'd';
+          $('kpiSoberSub').textContent = soberMonth + ' sober days this mo';
+
+          $('kpiWorkout').textContent = String(workouts);
+          $('kpiWorkoutSub').textContent = workoutMins + ' mins logged';
+
+          $('kpiMeals').textContent = mealDays ? Math.round((homeMeals / mealDays) * 100) + '%' : '—';
+          $('kpiMealsSub').textContent = mealDays ? Math.round(homeMeals) + ' of ' + mealDays + ' days home' : 'No meals logged';
+        }
+
+        function renderCalendar() {
+          var monthNames = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+          $('calMonthTitle').textContent = monthNames[state.month] + ' ' + state.year;
+
+          var firstDay = new Date(state.year, state.month, 1).getDay();
+          var daysInMonth = new Date(state.year, state.month + 1, 0).getDate();
+          var grid = $('calGrid');
+          grid.innerHTML = '';
+
+          for (var blank = 0; blank < firstDay; blank++) {
+            var emptyCell = document.createElement('div');
+            emptyCell.className = 'day-cell empty';
+            grid.appendChild(emptyCell);
+          }
+
+          for (var d = 1; d <= daysInMonth; d++) {
+            var key = toKey(state.year, state.month, d);
+            var e = state.entries[key];
+            var btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'day-cell';
+            if (key === todayKey) btn.classList.add('is-today');
+            if (e) btn.classList.add('has-data');
+            if (e && e.skipTag) btn.classList.add('is-skip');
+
+            var numSpan = document.createElement('span');
+            numSpan.className = 'day-num';
+            numSpan.textContent = String(d);
+            btn.appendChild(numSpan);
+
+            var dotsWrap = document.createElement('div');
+            dotsWrap.className = 'day-dots';
+
+            if (e) {
+              var f = state.filter;
+              if ((f === 'all' || f === 'health') && typeof e.health === 'number') {
+                var dotH = document.createElement('span');
+                dotH.className = 'dot';
+                dotH.style.background = healthColor(e.health);
+                dotsWrap.appendChild(dotH);
+              }
+              if ((f === 'all' || f === 'sleep') && typeof e.sleepHours === 'number') {
+                var dotS = document.createElement('span');
+                dotS.className = 'dot';
+                dotS.style.background = e.sleepHours >= 7 ? '#6366f1' : '#f59e0b';
+                dotsWrap.appendChild(dotS);
+              }
+              if ((f === 'all' || f === 'alcohol') && e.alcohol) {
+                var dotA = document.createElement('span');
+                dotA.className = 'dot';
+                dotA.style.background = e.alcohol === 'none' ? '#22c55e' : (e.alcohol === 'light' ? '#c084fc' : '#9333ea');
+                dotsWrap.appendChild(dotA);
+              }
+              if ((f === 'all' || f === 'workout') && e.workout === true) {
+                var dotW = document.createElement('span');
+                dotW.className = 'dot';
+                dotW.style.background = '#2563eb';
+                dotsWrap.appendChild(dotW);
+              }
+              if ((f === 'all' || f === 'meals') && e.meals) {
+                var dotM = document.createElement('span');
+                dotM.className = 'dot';
+                dotM.style.background = e.meals === 'home' ? '#0d9488' : (e.meals === 'both' ? '#f59e0b' : '#ea580c');
+                dotsWrap.appendChild(dotM);
+              }
+              if (e.skipTag) {
+                var skipBadge = document.createElement('span');
+                skipBadge.className = 'day-mini-tag';
+                skipBadge.textContent = e.skipTag.slice(0, 4);
+                dotsWrap.appendChild(skipBadge);
+              }
+            }
+
+            btn.appendChild(dotsWrap);
+
+            (function (dateKey) {
+              btn.addEventListener('click', function () {
+                openEntry(dateKey);
+              });
+            })(key);
+
+            grid.appendChild(btn);
+          }
+
+          var filterBtns = document.querySelectorAll('.cal-filter');
+          for (var j = 0; j < filterBtns.length; j++) {
+            filterBtns[j].classList.toggle('active', filterBtns[j].getAttribute('data-filter') === state.filter);
+          }
+
+          updateMonthlyKPIs();
+          updateBackupLabel();
+
+          var hintDismissed = false;
+          try {
+            hintDismissed = localStorage.getItem(HINT_KEY) === '1';
+          } catch (err) {}
+          $('hintBanner').classList.toggle('hidden', Object.keys(state.entries).length > 0 || hintDismissed);
+        }
+
+        /* ====================================================================
+           Annual Heatmap Rendering
+           ==================================================================== */
+        function getHeatmapLevel(e, metric) {
+          if (!e) return 0;
+          if (metric === 'sober') {
+            if (e.alcohol === 'none') return 4;
+            if (e.alcohol === 'light') return 2;
+            if (e.alcohol === 'drank') return 1;
+            return 0;
+          }
+          if (metric === 'workout') {
+            if (e.workout === true) return (e.workoutMins && e.workoutMins >= 45) ? 4 : 3;
+            if (e.workout === false) return 1;
+            return 0;
+          }
+          if (metric === 'home') {
+            if (e.meals === 'home') return 4;
+            if (e.meals === 'both') return 3;
+            if (e.meals === 'out') return 1;
+            return 0;
+          }
+          if (metric === 'sleep') {
+            if (typeof e.sleepHours !== 'number') return 0;
+            if (e.sleepHours >= 8) return 4;
+            if (e.sleepHours >= 7) return 3;
+            if (e.sleepHours >= 6) return 2;
+            return 1;
+          }
+          if (metric === 'energy') {
+            if (!e.health) return 0;
+            return e.health >= 5 ? 4 : (e.health === 4 ? 3 : (e.health === 3 ? 2 : 1));
+          }
+          // Composite Wellness Score (0..4)
+          var pts = 0;
+          if (e.alcohol === 'none') pts += 1;
+          if (e.workout === true) pts += 1;
+          if (e.meals === 'home') pts += 1;
+          else if (e.meals === 'both') pts += 0.5;
+          if (typeof e.sleepHours === 'number' && e.sleepHours >= 7) pts += 1;
+          if (typeof e.health === 'number' && e.health >= 4) pts += 1;
+          if (pts >= 4) return 4;
+          if (pts >= 3) return 3;
+          if (pts >= 2) return 2;
+          if (pts > 0 || e.health || e.alcohol || e.workout !== null || e.meals || e.note) return 1;
+          return 0;
+        }
+
+        function heatmapColor(level, metric) {
+          if (level === 0) return 'var(--bg-subtle)';
+          var palettes = {
+            score:   ['', '#a5b4fc', '#818cf8', '#4f46e5', '#16a34a'],
+            sober:   ['', '#c084fc', '#86efac', '#4ade80', '#16a34a'],
+            workout: ['', '#93c5fd', '#60a5fa', '#2563eb', '#1d4ed8'],
+            home:    ['', '#fdba74', '#fde047', '#2dd4bf', '#0d9488'],
+            sleep:   ['', '#fca5a5', '#fcd34d', '#818cf8', '#4f46e5'],
+            energy:  ['', '#ea580c', '#d97706', '#22c55e', '#15803d']
+          };
+          var p = palettes[metric] || palettes.score;
+          return p[level] || p[1];
+        }
+
+        function describeEntry(key, e) {
+          var dt = fromKey(key).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+          if (!e) return dt + ' - No entry yet';
+          var parts = [];
+          if (e.health) parts.push('Energy ' + e.health + '/5');
+          if (e.sleepHours) parts.push('Sleep ' + e.sleepHours + 'h');
+          if (e.alcohol === 'none') parts.push('0 Drinks');
+          if (e.alcohol === 'light') parts.push('1-2 Drinks');
+          if (e.alcohol === 'drank') parts.push('3+ Drinks');
+          if (e.workout === true) parts.push(e.workoutType ? e.workoutType : 'Workout');
+          if (e.meals) parts.push(e.meals === 'home' ? 'Ate Home' : (e.meals === 'out' ? 'Ate Out' : 'Mixed Meals'));
+          if (e.skipTag) parts.push('[' + e.skipTag + ']');
+          return dt + ' · ' + (parts.length ? parts.join(' • ') : 'Note logged');
+        }
+
+        function renderHeatmap() {
+          var y = state.hmYear;
+          var metric = state.hmMetric;
+
+          var yearBtns = document.querySelectorAll('.year-pill');
+          for (var i = 0; i < yearBtns.length; i++) {
+            yearBtns[i].classList.toggle('active', Number(yearBtns[i].getAttribute('data-year')) === y);
+          }
+          var metricBtns = document.querySelectorAll('.hm-metric');
+          for (var j = 0; j < metricBtns.length; j++) {
+            metricBtns[j].classList.toggle('active', metricBtns[j].getAttribute('data-hmetric') === metric);
+          }
+
+          var jan1 = new Date(y, 0, 1);
+          var dec31 = new Date(y, 11, 31);
+          var startOffset = jan1.getDay();
+          var totalDays = Math.round((dec31 - jan1) / 86400000) + 1;
+          var totalCells = Math.ceil((startOffset + totalDays) / 7) * 7;
+          var numWeeks = totalCells / 7;
+
+          var monthsEl = $('hmMonths');
+          monthsEl.style.gridTemplateColumns = '20px repeat(' + numWeeks + ', 12px)';
+          monthsEl.innerHTML = '<span></span>';
+          var mNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+          var lastM = -1;
+
+          for (var w = 0; w < numWeeks; w++) {
+            var mSpan = document.createElement('span');
+            var wd = new Date(y, 0, 1 - startOffset + w * 7);
+            if (wd.getFullYear() === y && wd.getMonth() !== lastM) {
+              mSpan.textContent = mNames[wd.getMonth()];
+              lastM = wd.getMonth();
+            }
+            monthsEl.appendChild(mSpan);
+          }
+
+          var weeksEl = $('hmWeeks');
+          weeksEl.innerHTML = '';
+
+          var activeDays = 0;
+          var streak = 0, longestStreak = 0;
+
+          for (var cell = 0; cell < totalCells; cell++) {
+            var d = new Date(y, 0, 1 - startOffset + cell);
+            var tile = document.createElement('button');
+            tile.type = 'button';
+            tile.className = 'hm-tile';
+
+            if (d.getFullYear() !== y) {
+              tile.classList.add('out-year');
+              weeksEl.appendChild(tile);
+              continue;
+            }
+
+            var key = toKey(d.getFullYear(), d.getMonth(), d.getDate());
+            var e = state.entries[key];
+            var lvl = getHeatmapLevel(e, metric);
+            tile.style.background = heatmapColor(lvl, metric);
+            if (key === todayKey) tile.classList.add('is-today-tile');
+
+            var isHit =
+              metric === 'sober' ? (e && e.alcohol === 'none') :
+              metric === 'workout' ? (e && e.workout === true) :
+              metric === 'home' ? (e && (e.meals === 'home' || e.meals === 'both')) :
+              metric === 'sleep' ? (e && typeof e.sleepHours === 'number' && e.sleepHours >= 7) :
+              metric === 'energy' ? (e && typeof e.health === 'number' && e.health >= 4) :
+              (lvl >= 2);
+
+            if (isHit) {
+              activeDays++;
+              streak++;
+              if (streak > longestStreak) longestStreak = streak;
+            } else if (e && e.skipTag) {
+              // Forgiving streak pause on Rest / Travel / Sick
+            } else {
+              streak = 0;
+            }
+
+            (function (tileKey) {
+              tile.addEventListener('click', function () {
+                state.hmInspectedKey = tileKey;
+                $('hmInspectSummary').textContent = describeEntry(tileKey, state.entries[tileKey]);
+                $('hmInspectBar').classList.remove('hidden');
+              });
+            })(key);
+
+            weeksEl.appendChild(tile);
+          }
+
+          var denom = (y === now.getFullYear())
+            ? Math.max(1, Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - jan1) / 86400000) + 1)
+            : totalDays;
+
+          var lblMap = {
+            score: 'Strong Days',
+            sober: 'Sober Days',
+            workout: 'Workouts',
+            home: 'Home Meal Days',
+            sleep: '7h+ Sleep Nights',
+            energy: 'High-Energy Days'
+          };
+
+          $('hmActiveDays').textContent = String(activeDays);
+          $('hmActiveLabel').textContent = lblMap[metric] || 'Active Days';
+          $('hmConsistency').textContent = Math.min(100, Math.round((activeDays / denom) * 100)) + '%';
+          $('hmLongestStreak').textContent = longestStreak + 'd';
+
+          var swatches = '';
+          for (var lv = 0; lv <= 4; lv++) {
+            swatches += '<span class="hm-swatch" style="background:' + heatmapColor(lv, metric) + '"></span>';
+          }
+          $('hmLegend').innerHTML = '<span>Less</span>' + swatches + '<span>More</span>';
+
+          if (state.hmInspectedKey) {
+            $('hmInspectSummary').textContent = describeEntry(state.hmInspectedKey, state.entries[state.hmInspectedKey]);
+          }
+        }
+
+        /* ====================================================================
+           Predictive Multivariate Ridge Regression & Statistical Insights
+           ==================================================================== */
+        function solveLinearSystem(A, b) {
+          var n = b.length;
+          var M = [];
+          for (var i = 0; i < n; i++) {
+            M[i] = A[i].slice();
+            M[i].push(b[i]);
+          }
+          for (var col = 0; col < n; col++) {
+            var pivot = col;
+            for (var r = col + 1; r < n; r++) {
+              if (Math.abs(M[r][col]) > Math.abs(M[pivot][col])) pivot = r;
+            }
+            var tmp = M[col];
+            M[col] = M[pivot];
+            M[pivot] = tmp;
+
+            if (Math.abs(M[col][col]) < 1e-8) continue;
+            var div = M[col][col];
+            for (var c = col; c <= n; c++) M[col][c] /= div;
+            for (var row = 0; row < n; row++) {
+              if (row === col) continue;
+              var factor = M[row][col];
+              for (var k = col; k <= n; k++) {
+                M[row][k] -= factor * M[col][k];
+              }
+            }
+          }
+          var x = [];
+          for (var idx = 0; idx < n; idx++) {
+            x.push(M[idx][n]);
+          }
+          return x;
+        }
+
+        // Extract standardized feature vector [1, sleepNorm, alcoholNorm, waterNorm, homeNorm, stressNorm, workoutNorm]
+        function extractFeatures(e) {
+          var sleepVal = typeof e.sleepHours === 'number' ? (e.sleepHours - 7.0) / 1.5 : 0;
+          var alcVal = e.alcohol === 'drank' ? 1 : (e.alcohol === 'light' ? 0.4 : (e.alcohol === 'none' ? -0.3 : 0));
+          var waterVal = e.hydration === true ? 0.5 : (e.hydration === false ? -0.5 : 0);
+          var homeVal = e.meals === 'home' ? 0.5 : (e.meals === 'out' ? -0.5 : 0);
+          var stressVal = typeof e.stress === 'number' ? (e.stress - 3.0) / 2.0 : 0;
+          var workVal = e.workout === true ? 0.5 : (e.workout === false ? -0.3 : 0);
+          return [1, sleepVal, alcVal, waterVal, homeVal, stressVal, workVal];
+        }
+
+        function trainPredictiveModel() {
+          // Domain-informed Bayesian priors (intercept + 6 weights)
+          var priorW = [3.55, 0.55, -0.75, 0.25, 0.30, -0.45, 0.25];
+          var priorWorkoutW = [0.55, 0.14, -0.22, 0.08, 0.16, -0.10, 0.08];
+
+          var keys = Object.keys(state.entries).sort();
+          var pairs = [];
+          for (var i = 0; i < keys.length; i++) {
+            var cur = state.entries[keys[i]];
+            var nxt = state.entries[shiftKey(keys[i], 1)];
+            if (cur && nxt && typeof nxt.health === 'number') {
+              pairs.push({ x: extractFeatures(cur), yEnergy: nxt.health, yWork: nxt.workout === true ? 1 : (nxt.workout === false ? 0 : null) });
             }
           }
 
-          cell.appendChild(ind);
-          cell.addEventListener('click', () => openEntry(key));
-          grid.appendChild(cell);
-        }
-
-        document.querySelectorAll('.filter-pill').forEach(btn => {
-          btn.classList.toggle('active', btn.dataset.filter === state.filter);
-        });
-
-        updateKPIs();
-
-        let hintDismissed = false;
-        try { hintDismissed = localStorage.getItem(HINT_KEY) === '1'; } catch (_) {}
-        $('hintBanner').classList.toggle('hidden', Object.keys(state.entries).length > 0 || hintDismissed);
-      }
-
-      function makeDot(color) {
-        const s = document.createElement('span');
-        s.className = 'mini-dot';
-        s.style.background = color;
-        return s;
-      }
-
-      /* ---------------- Entry Sheet ---------------- */
-      function openEntry(key) {
-        state.selectedKey = key;
-        const existing = state.entries[key];
-        state.draft = existing ? { ...emptyDraft(), ...existing } : emptyDraft();
-
-        const dt = fromKey(key);
-        $('sheetDateTitle').textContent = dt.toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' });
-        $('sheetDateSub').textContent = key === todayKey ? `${key} · Today` : key;
-        $('btnClearDay').classList.toggle('hidden', !existing);
-        $('noteInput').value = state.draft.note || '';
-
-        syncDraftUI();
-        $('entryOverlay').classList.remove('hidden');
-        document.body.style.overflow = 'hidden';
-        renderCalendar();
-      }
-
-      function closeEntry() {
-        $('entryOverlay').classList.add('hidden');
-        document.body.style.overflow = '';
-        state.selectedKey = null;
-        renderCalendar();
-      }
-
-      function syncDraftUI() {
-        const d = state.draft;
-
-        // Health 1-5
-        $('btnClearHealth').classList.toggle('hidden', !d.health);
-        document.querySelectorAll('#healthGrid .choice-btn').forEach(btn => {
-          const val = Number(btn.dataset.health);
-          const active = d.health === val;
-          btn.style.background = active ? healthColorHex(val) : '';
-          btn.style.borderColor = active ? healthColorHex(val) : '';
-          btn.style.color = active ? (val === 3 ? '#111' : '#fff') : '';
-        });
-
-        // Alcohol
-        styleChoice($('btnAlcNone'), d.alcohol === 'none', 'var(--green-soft)', 'var(--green)', 'var(--green)');
-        styleChoice($('btnAlcDrank'), d.alcohol === 'drank', 'var(--purple-soft)', 'var(--purple)', 'var(--purple)');
-
-        // Workout
-        styleChoice($('btnWorkYes'), d.workout === true, 'var(--blue-soft)', 'var(--blue)', 'var(--blue)');
-        styleChoice($('btnWorkNo'), d.workout === false, 'var(--bg-subtle)', 'var(--border-strong)', 'var(--text)');
-        $('workoutTypes').classList.toggle('hidden', d.workout !== true);
-
-        document.querySelectorAll('#workoutTypes .type-pill').forEach(btn => {
-          btn.classList.toggle('active', d.workoutType === btn.dataset.wtype);
-        });
-
-        // Meals
-        document.querySelectorAll('[data-meal]').forEach(btn => {
-          const m = btn.dataset.meal;
-          const active = d.meals === m;
-          if (m === 'home') styleChoice(btn, active, 'var(--teal-soft)', 'var(--teal)', 'var(--teal)');
-          if (m === 'out') styleChoice(btn, active, 'var(--orange-soft)', 'var(--orange)', 'var(--orange)');
-          if (m === 'both') styleChoice(btn, active, 'var(--yellow-soft)', 'var(--yellow)', 'var(--text)');
-        });
-      }
-
-      function styleChoice(el, active, bg, border, color) {
-        el.style.background = active ? bg : '';
-        el.style.borderColor = active ? border : '';
-        el.style.color = active ? color : '';
-      }
-
-      function saveEntry() {
-        if (!state.selectedKey) return;
-        const d = { ...state.draft, note: $('noteInput').value.trim() };
-        const isEmpty = !d.health && !d.alcohol && d.workout === null && !d.meals && !d.note;
-        if (isEmpty) {
-          delete state.entries[state.selectedKey];
-        } else {
-          state.entries[state.selectedKey] = d;
-        }
-        saveEntries();
-        closeEntry();
-        showToast(isEmpty ? 'Day cleared' : 'Saved offline');
-      }
-
-      /* ---------------- Settings & Import/Export ---------------- */
-      function exportJsonFile() {
-        const data = JSON.stringify(state.entries, null, 2);
-        try {
-          const blob = new Blob([data], { type: 'application/json' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = `healthcal-backup-${todayKey}.json`;
-          document.body.appendChild(a);
-          a.click();
-          document.body.removeChild(a);
-          URL.revokeObjectURL(url);
-          showToast('Backup exported');
-        } catch (_) {
-          copyJsonFallback();
-        }
-      }
-
-      function copyJsonFallback() {
-        const data = JSON.stringify(state.entries, null, 2);
-        const ta = document.createElement('textarea');
-        ta.value = data;
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try {
-          document.execCommand('copy');
-          showToast('JSON copied to clipboard');
-        } catch (_) {
-          showToast('Could not copy JSON');
-        }
-        document.body.removeChild(ta);
-      }
-
-      function importJsonText(text) {
-        try {
-          const parsed = JSON.parse(text);
-          if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
-            throw new Error('Invalid');
+          var n = pairs.length;
+          if (n < 4) {
+            return {
+              weights: priorW,
+              workoutWeights: priorWorkoutW,
+              sampleSize: n,
+              r2: null,
+              isPersonalized: false
+            };
           }
-          state.entries = { ...state.entries, ...parsed };
-          saveEntries();
-          renderCalendar();
-          $('pasteJsonInput').value = '';
-          $('settingsOverlay').classList.add('hidden');
-          showToast('Backup imported');
-        } catch (_) {
-          showToast('Invalid JSON format');
+
+          // Ridge regression centered around prior weights: (X^T X + lambda I) delta = X^T (y - X w0)
+          var p = priorW.length;
+          var lambda = 3.0;
+          var XtX = [];
+          var Xty = [];
+          for (var r = 0; r < p; r++) {
+            XtX[r] = [];
+            for (var c = 0; c < p; c++) XtX[r][c] = (r === c ? lambda : 0);
+            Xty[r] = 0;
+          }
+
+          var yMean = 0;
+          for (var idx = 0; idx < n; idx++) yMean += pairs[idx].yEnergy;
+          yMean /= n;
+
+          for (var idx2 = 0; idx2 < n; idx2++) {
+            var x = pairs[idx2].x;
+            var priorPred = 0;
+            for (var j = 0; j < p; j++) priorPred += x[j] * priorW[j];
+            var resid = pairs[idx2].yEnergy - priorPred;
+            for (var a = 0; a < p; a++) {
+              Xty[a] += x[a] * resid;
+              for (var b = 0; b < p; b++) {
+                XtX[a][b] += x[a] * x[b];
+              }
+            }
+          }
+
+          var delta = solveLinearSystem(XtX, Xty);
+          var learnedW = [];
+          for (var wIdx = 0; wIdx < p; wIdx++) {
+            learnedW.push(priorW[wIdx] + delta[wIdx]);
+          }
+
+          // Compute R-squared on historical pairs
+          var ssRes = 0, ssTot = 0;
+          for (var m = 0; m < n; m++) {
+            var pred = 0;
+            for (var f = 0; f < p; f++) pred += pairs[m].x[f] * learnedW[f];
+            pred = Math.max(1, Math.min(5, pred));
+            ssRes += Math.pow(pairs[m].yEnergy - pred, 2);
+            ssTot += Math.pow(pairs[m].yEnergy - yMean, 2);
+          }
+          var r2 = ssTot > 0.01 ? Math.max(0, Math.min(0.99, 1 - (ssRes / ssTot))) : 0;
+
+          return {
+            weights: learnedW,
+            workoutWeights: priorWorkoutW,
+            sampleSize: n,
+            r2: r2,
+            isPersonalized: true
+          };
         }
-      }
 
-      /* ---------------- Events ---------------- */
-      $('btnTheme').addEventListener('click', toggleTheme);
-      $('btnThemeSettings').addEventListener('click', toggleTheme);
+        function updateSimulatorPrediction(model) {
+          var s = state.sim;
+          var simEntry = {
+            sleepHours: s.sleep,
+            alcohol: s.alcohol === 0 ? 'none' : (s.alcohol === 1 ? 'light' : 'drank'),
+            hydration: s.water === 1,
+            meals: s.meals === 1 ? 'home' : 'out',
+            stress: s.stress,
+            workout: s.workout === 1
+          };
+          var x = extractFeatures(simEntry);
+          var ePred = 0;
+          var wPred = 0;
+          for (var i = 0; i < x.length; i++) {
+            ePred += x[i] * model.weights[i];
+            wPred += x[i] * model.workoutWeights[i];
+          }
+          ePred = Math.max(1.0, Math.min(5.0, ePred));
+          wPred = Math.max(12, Math.min(96, Math.round(wPred * 100)));
 
-      $('btnDismissHint').addEventListener('click', () => {
-        try { localStorage.setItem(HINT_KEY, '1'); } catch (_) {}
-        $('hintBanner').classList.add('hidden');
-      });
+          $('predEnergyVal').textContent = ePred.toFixed(1);
+          $('predEnergyVal').style.color = ePred >= 3.8 ? 'var(--green)' : (ePred >= 2.8 ? 'var(--amber)' : 'var(--red)');
+          $('predWorkoutVal').textContent = wPred + '%';
 
-      $('btnPrev').addEventListener('click', () => {
-        state.month--;
-        if (state.month < 0) { state.month = 11; state.year--; }
-        renderCalendar();
-      });
+          if (model.isPersonalized) {
+            var r2Txt = model.r2 !== null ? ' · R² ' + Math.round(model.r2 * 100) + '%' : '';
+            $('modelConfBadge').textContent = 'Personalized (' + model.sampleSize + 'd' + r2Txt + ')';
+          } else {
+            $('modelConfBadge').textContent = 'Baseline Prior (' + model.sampleSize + '/4d paired)';
+          }
+        }
 
-      $('btnNext').addEventListener('click', () => {
-        state.month++;
-        if (state.month > 11) { state.month = 0; state.year++; }
-        renderCalendar();
-      });
+        function renderInsightsTab() {
+          var model = trainPredictiveModel();
+          updateSimulatorPrediction(model);
 
-      $('btnToday').addEventListener('click', () => {
-        state.year = now.getFullYear();
-        state.month = now.getMonth();
-        renderCalendar();
-      });
+          // Sync simulator button active states
+          var simBtns = document.querySelectorAll('.sim-btn');
+          for (var i = 0; i < simBtns.length; i++) {
+            var prop = simBtns[i].getAttribute('data-sim');
+            var val = Number(simBtns[i].getAttribute('data-val'));
+            simBtns[i].classList.toggle('active', state.sim[prop] === val);
+          }
 
-      $('fabToday').addEventListener('click', () => {
-        state.year = now.getFullYear();
-        state.month = now.getMonth();
-        openEntry(todayKey);
-      });
+          // Feature weights visualization
+          var labels = ['Sleep Duration', 'Alcohol Intake', 'Hydration Goal', 'Ate Home', 'Stress Level', 'Workout Carryover'];
+          var weightRows = '';
+          for (var w = 1; w < model.weights.length; w++) {
+            var valW = model.weights[w];
+            var pct = Math.min(100, Math.round(Math.abs(valW) * 95));
+            var isPos = valW >= 0;
+            var barColor = isPos ? 'var(--green)' : 'var(--red)';
+            var sign = isPos ? '+' : '';
+            weightRows +=
+              '<div class="weight-row">' +
+                '<span class="weight-name">' + labels[w - 1] + '</span>' +
+                '<div class="weight-track"><div style="width:' + pct + '%; background:' + barColor + '; border-radius:999px;"></div></div>' +
+                '<span class="weight-val" style="color:' + barColor + ';">' + sign + valW.toFixed(2) + '</span>' +
+              '</div>';
+          }
+          $('featureWeightsBox').innerHTML =
+            '<div class="insight-box-top"><span>Learned Next-Day Energy Drivers</span><span>Impact Weight</span></div>' +
+            '<div style="display:flex; flex-direction:column; gap:7px; margin-top:4px;">' + weightRows + '</div>';
 
-      document.querySelectorAll('.filter-pill').forEach(btn => {
-        btn.addEventListener('click', () => {
-          state.filter = btn.dataset.filter;
-          renderCalendar();
-        });
-      });
+          // Cause & Effect Statistics across all entries
+          var keys = Object.keys(state.entries).sort();
+          $('corrSampleBadge').textContent = keys.length + (keys.length === 1 ? ' day' : ' days');
 
-      // Entry Sheet Controls
-      $('btnCloseEntry').addEventListener('click', closeEntry);
-      $('entryOverlay').addEventListener('click', (e) => { if (e.target === $('entryOverlay')) closeEntry(); });
+          var soberNext = { sum: 0, n: 0 };
+          var lightNext = { sum: 0, n: 0 };
+          var heavyNext = { sum: 0, n: 0 };
 
-      document.querySelectorAll('#healthGrid .choice-btn').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const val = Number(btn.dataset.health);
-          state.draft.health = state.draft.health === val ? null : val;
+          var sleepGood = { sum: 0, n: 0 };
+          var sleepLow = { sum: 0, n: 0 };
+
+          var homeWork = { hit: 0, n: 0 };
+          var outWork = { hit: 0, n: 0 };
+
+          var highStressDrink = { hit: 0, n: 0 };
+          var lowStressDrink = { hit: 0, n: 0 };
+
+          var dowStats = [];
+          for (var dIdx = 0; dIdx < 7; dIdx++) dowStats.push({ total: 0, drank: 0, out: 0 });
+
+          for (var k = 0; k < keys.length; k++) {
+            var key = keys[k];
+            var e = state.entries[key];
+            if (!e) continue;
+            var nextE = state.entries[shiftKey(key, 1)];
+
+            if (nextE && typeof nextE.health === 'number') {
+              if (e.alcohol === 'none') { soberNext.sum += nextE.health; soberNext.n++; }
+              else if (e.alcohol === 'light') { lightNext.sum += nextE.health; lightNext.n++; }
+              else if (e.alcohol === 'drank') { heavyNext.sum += nextE.health; heavyNext.n++; }
+            }
+
+            if (typeof e.sleepHours === 'number' && typeof e.health === 'number') {
+              if (e.sleepHours >= 7) { sleepGood.sum += e.health; sleepGood.n++; }
+              else { sleepLow.sum += e.health; sleepLow.n++; }
+            }
+
+            if (e.meals === 'home' && e.workout !== null) {
+              homeWork.n++;
+              if (e.workout === true) homeWork.hit++;
+            } else if (e.meals === 'out' && e.workout !== null) {
+              outWork.n++;
+              if (e.workout === true) outWork.hit++;
+            }
+
+            if (typeof e.stress === 'number' && e.alcohol) {
+              if (e.stress >= 4) {
+                highStressDrink.n++;
+                if (e.alcohol === 'light' || e.alcohol === 'drank') highStressDrink.hit++;
+              } else {
+                lowStressDrink.n++;
+                if (e.alcohol === 'light' || e.alcohol === 'drank') lowStressDrink.hit++;
+              }
+            }
+
+            var dow = fromKey(key).getDay();
+            dowStats[dow].total++;
+            if (e.alcohol === 'light' || e.alcohol === 'drank') dowStats[dow].drank++;
+            if (e.meals === 'out' || e.meals === 'both') dowStats[dow].out++;
+          }
+
+          function buildCard(title, pillText, pillCls, leftVal, leftLbl, rightVal, rightLbl, fallbackText) {
+            if (leftVal === null && rightVal === null) {
+              return '<div class="insight-box"><div class="insight-box-top"><span>' + title + '</span><span class="delta-pill delta-neutral">Needs data</span></div><div class="insight-desc">' + fallbackText + '</div></div>';
+            }
+            return '<div class="insight-box">' +
+              '<div class="insight-box-top"><span>' + title + '</span><span class="delta-pill ' + pillCls + '">' + pillText + '</span></div>' +
+              '<div class="insight-compare">' +
+                '<div><span class="insight-num" style="color:var(--green);">' + (leftVal !== null ? leftVal : '—') + '</span><span class="insight-desc">' + leftLbl + '</span></div>' +
+                '<div style="text-align:right;"><span class="insight-num" style="color:var(--purple);">' + (rightVal !== null ? rightVal : '—') + '</span><span class="insight-desc">' + rightLbl + '</span></div>' +
+              '</div></div>';
+          }
+
+          // Card 1: Alcohol vs Next-Day Energy
+          var alcLeft = soberNext.n ? (soberNext.sum / soberNext.n).toFixed(1) : null;
+          var anyDrinkSum = lightNext.sum + heavyNext.sum;
+          var anyDrinkN = lightNext.n + heavyNext.n;
+          var alcRight = anyDrinkN ? (anyDrinkSum / anyDrinkN).toFixed(1) : null;
+          var alcPill = 'Paired days';
+          var alcCls = 'delta-neutral';
+          if (alcLeft !== null && alcRight !== null) {
+            var diffA = Number(alcLeft) - Number(alcRight);
+            alcPill = (diffA >= 0 ? '+' : '') + diffA.toFixed(1) + ' sober lift';
+            alcCls = diffA > 0.15 ? 'delta-pos' : (diffA < -0.15 ? 'delta-neg' : 'delta-neutral');
+          }
+
+          // Card 2: Sleep 7h+ vs <7h Energy
+          var slpLeft = sleepGood.n ? (sleepGood.sum / sleepGood.n).toFixed(1) : null;
+          var slpRight = sleepLow.n ? (sleepLow.sum / sleepLow.n).toFixed(1) : null;
+          var slpPill = 'Sleep logged';
+          var slpCls = 'delta-neutral';
+          if (slpLeft !== null && slpRight !== null) {
+            var diffS = Number(slpLeft) - Number(slpRight);
+            slpPill = (diffS >= 0 ? '+' : '') + diffS.toFixed(1) + ' pts 7h+';
+            slpCls = diffS > 0.15 ? 'delta-pos' : 'delta-neutral';
+          }
+
+          // Card 3: Home Cooking -> Workout Rate
+          var mealLeft = homeWork.n ? Math.round((homeWork.hit / homeWork.n) * 100) + '%' : null;
+          var mealRight = outWork.n ? Math.round((outWork.hit / outWork.n) * 100) + '%' : null;
+          var mealPill = 'Meal synergy';
+          var mealCls = 'delta-neutral';
+          if (homeWork.n && outWork.n) {
+            var diffM = Math.round((homeWork.hit / homeWork.n) * 100) - Math.round((outWork.hit / outWork.n) * 100);
+            mealPill = (diffM >= 0 ? '+' : '') + diffM + '% at home';
+            mealCls = diffM > 5 ? 'delta-pos' : 'delta-neutral';
+          }
+
+          // Card 4: Stress -> Drinking Trigger Rate
+          var strLeft = lowStressDrink.n ? Math.round((lowStressDrink.hit / lowStressDrink.n) * 100) + '%' : null;
+          var strRight = highStressDrink.n ? Math.round((highStressDrink.hit / highStressDrink.n) * 100) + '%' : null;
+          var strPill = 'Stress link';
+          var strCls = 'delta-neutral';
+          if (lowStressDrink.n && highStressDrink.n) {
+            var diffSt = Math.round((highStressDrink.hit / highStressDrink.n) * 100) - Math.round((lowStressDrink.hit / lowStressDrink.n) * 100);
+            strPill = (diffSt >= 0 ? '+' : '') + diffSt + '% when stressed';
+            strCls = diffSt > 10 ? 'delta-neg' : 'delta-neutral';
+          }
+
+          $('correlationsGrid').innerHTML =
+            buildCard('Alcohol → Next-Day Energy', alcPill, alcCls, alcLeft, 'After 0 drinks (' + soberNext.n + 'd)', alcRight, 'After drinking (' + anyDrinkN + 'd)', 'Log alcohol intake and next-day energy on consecutive days to measure recovery impact.') +
+            buildCard('Sleep 7h+ → Same-Day Energy', slpPill, slpCls, slpLeft, '7h+ sleep (' + sleepGood.n + 'd)', slpRight, '<7h sleep (' + sleepLow.n + 'd)', 'Log sleep duration alongside daily energy to see your personal sleep threshold.') +
+            buildCard('Home Meals → Workout Rate', mealPill, mealCls, mealLeft, 'Ate home (' + homeWork.n + 'd)', mealRight, 'Ate out (' + outWork.n + 'd)', 'Log meals and workouts to see how home cooking boosts training consistency.') +
+            buildCard('High Stress → Drink Trigger', strPill, strCls, strLeft, 'Low stress 1–3 (' + lowStressDrink.n + 'd)', strRight, 'High stress 4–5 (' + highStressDrink.n + 'd)', 'Log daily stress (1–5) and alcohol to detect stress-driven drinking patterns.');
+
+          // 14-day Rolling Pace -> 30-Day & 2027 Trajectory
+          var recentKeys = [];
+          for (var r = 0; r < 14; r++) {
+            var rk = shiftKey(todayKey, -r);
+            if (state.entries[rk]) recentKeys.push(rk);
+          }
+
+          var rSober = 0, rWork = 0, rHome = 0, rDenom = Math.max(1, recentKeys.length);
+          for (var u = 0; u < recentKeys.length; u++) {
+            var re = state.entries[recentKeys[u]];
+            if (re.alcohol === 'none') rSober++;
+            if (re.workout === true) rWork++;
+            if (re.meals === 'home') rHome++;
+          }
+
+          var soberRate = recentKeys.length ? (rSober / rDenom) : 0.7;
+          var workRate = recentKeys.length ? (rWork / rDenom) : 0.45;
+          var homeRate = recentKeys.length ? (rHome / rDenom) : 0.65;
+
+          $('trajectoryGrid').innerHTML =
+            '<div class="insight-box">' +
+              '<div class="insight-box-top"><span>30-Day Projected Pace</span><span class="delta-pill delta-pos">Next 30d</span></div>' +
+              '<div class="insight-compare">' +
+                '<div><span class="insight-num" style="color:var(--green);">' + Math.round(soberRate * 30) + 'd</span><span class="insight-desc">Sober days / 30d</span></div>' +
+                '<div style="text-align:right;"><span class="insight-num" style="color:var(--blue);">' + Math.round(workRate * 30) + '</span><span class="insight-desc">Workouts / 30d</span></div>' +
+              '</div>' +
+            '</div>' +
+            '<div class="insight-box">' +
+              '<div class="insight-box-top"><span>Full-Year 2027 Projection</span><span class="delta-pill delta-neutral">365d Run Rate</span></div>' +
+              '<div class="insight-compare">' +
+                '<div><span class="insight-num" style="color:var(--teal);">' + Math.round(homeRate * 365) + 'd</span><span class="insight-desc">Home-cooked days</span></div>' +
+                '<div style="text-align:right;"><span class="insight-num" style="color:var(--accent);">' + Math.round(workRate * 365) + '</span><span class="insight-desc">Annual workouts</span></div>' +
+              '</div>' +
+            '</div>';
+
+          // Day-of-Week Vulnerability Bars (Mon -> Sun)
+          var order = [1, 2, 3, 4, 5, 6, 0];
+          var dNames = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+          var peakDay = null, peakPct = 0;
+          var colsHtml = '';
+
+          for (var o = 0; o < order.length; o++) {
+            var st = dowStats[order[o]];
+            var maxPoss = st.total * 2;
+            var pct = maxPoss > 0 ? Math.round(((st.drank + st.out) / maxPoss) * 100) : 0;
+            if (st.total > 0 && pct > peakPct) {
+              peakPct = pct;
+              peakDay = dNames[o];
+            }
+            var barCol = pct >= 60 ? 'var(--purple)' : (pct >= 30 ? 'var(--orange)' : 'var(--accent)');
+            colsHtml +=
+              '<div class="dow-col">' +
+                '<div class="dow-track"><div class="dow-fill" style="height:' + Math.max(pct, st.total ? 12 : 0) + '%; background:' + barCol + ';"></div></div>' +
+                '<span class="dow-label">' + dNames[o] + '</span>' +
+              '</div>';
+          }
+
+          $('dowTriggerBox').innerHTML =
+            '<div class="insight-box-top"><span>Weekly Drink &amp; Dining-Out Vulnerability</span><span>' + (peakDay ? 'Highest risk: <strong>' + peakDay + '</strong>' : 'Log days to detect') + '</span></div>' +
+            '<div class="dow-bars">' + colsHtml + '</div>';
+        }
+
+        /* ====================================================================
+           View Switcher
+           ==================================================================== */
+        function switchView(view) {
+          state.view = view;
+          $('tabCalendar').classList.toggle('active', view === 'calendar');
+          $('tabHeatmap').classList.toggle('active', view === 'heatmap');
+          $('tabInsights').classList.toggle('active', view === 'insights');
+
+          $('viewCalendar').classList.toggle('hidden', view !== 'calendar');
+          $('viewHeatmap').classList.toggle('hidden', view !== 'heatmap');
+          $('viewInsights').classList.toggle('hidden', view !== 'insights');
+
+          if (view === 'calendar') renderCalendar();
+          else if (view === 'heatmap') renderHeatmap();
+          else if (view === 'insights') renderInsightsTab();
+        }
+
+        /* ====================================================================
+           Quick-Log Daily Drawer Logic
+           ==================================================================== */
+        function setSegActive(containerId, val, activeClass) {
+          var box = $(containerId);
+          if (!box) return;
+          var btns = box.querySelectorAll('.seg-btn');
+          var cls = activeClass || 'active';
+          for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.remove('active', 'active-green', 'active-purple', 'active-blue', 'active-teal', 'active-orange');
+            if (val !== null && val !== '' && btns[i].getAttribute('data-val') === String(val)) {
+              btns[i].classList.add(cls);
+            }
+          }
+        }
+
+        function syncDraftUI() {
+          var d = state.draft;
+          setSegActive('segHealth', d.health, d.health >= 4 ? 'active-green' : 'active');
+          setSegActive('segAlcohol', d.alcohol, d.alcohol === 'none' ? 'active-green' : 'active-purple');
+          setSegActive('segWorkout', d.workout, d.workout === true ? 'active-blue' : 'active');
+
+          var wDet = $('workoutDetails');
+          if (d.workout === true) {
+            wDet.classList.remove('hidden');
+            setSegActive('segWorkoutType', d.workoutType, 'active-blue');
+            setSegActive('segWorkoutMins', d.workoutMins, 'active-blue');
+          } else {
+            wDet.classList.add('hidden');
+          }
+
+          setSegActive('segMeals', d.meals, d.meals === 'home' ? 'active-teal' : (d.meals === 'out' ? 'active-orange' : 'active'));
+          setSegActive('segMealQuality', d.mealQuality, 'active-teal');
+          setSegActive('segSleepHours', d.sleepHours, d.sleepHours >= 7 ? 'active-green' : 'active');
+          setSegActive('segSleepQuality', d.sleepQuality, 'active');
+          setSegActive('segHydration', d.hydration, d.hydration === true ? 'active-blue' : 'active');
+          setSegActive('segStress', d.stress, d.stress >= 4 ? 'active-purple' : 'active');
+          setSegActive('segSteps', d.steps, 'active-teal');
+          setSegActive('segSkipTag', d.skipTag, 'active-orange');
+          $('noteInput').value = d.note || '';
+        }
+
+        function openEntry(key) {
+          state.selectedKey = key;
+          var existing = state.entries[key];
+          state.draft = existing ? normalizeEntry(existing) : emptyDraft();
+
+          var dt = fromKey(key);
+          $('sheetDateTitle').textContent = dt.toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric', year: 'numeric' });
+          $('sheetDateSub').textContent = key === todayKey ? 'Today · Tap options to log' : 'Tap options to update log';
+
           syncDraftUI();
-        });
-      });
-      $('btnClearHealth').addEventListener('click', () => {
-        state.draft.health = null;
-        syncDraftUI();
-      });
+          $('entryOverlay').classList.remove('hidden');
+        }
 
-      $('btnAlcNone').addEventListener('click', () => {
-        state.draft.alcohol = state.draft.alcohol === 'none' ? null : 'none';
-        syncDraftUI();
-      });
-      $('btnAlcDrank').addEventListener('click', () => {
-        state.draft.alcohol = state.draft.alcohol === 'drank' ? null : 'drank';
-        syncDraftUI();
-      });
+        function closeEntry() {
+          $('entryOverlay').classList.add('hidden');
+          state.selectedKey = null;
+        }
 
-      $('btnWorkYes').addEventListener('click', () => {
-        state.draft.workout = state.draft.workout === true ? null : true;
-        if (state.draft.workout !== true) state.draft.workoutType = '';
-        syncDraftUI();
-      });
-      $('btnWorkNo').addEventListener('click', () => {
-        state.draft.workout = state.draft.workout === false ? null : false;
-        state.draft.workoutType = '';
-        syncDraftUI();
-      });
+        function saveCurrentEntry() {
+          if (!state.selectedKey) return;
+          var d = state.draft;
+          d.note = $('noteInput').value.trim();
 
-      document.querySelectorAll('#workoutTypes .type-pill').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const t = btn.dataset.wtype;
-          state.draft.workoutType = state.draft.workoutType === t ? '' : t;
+          var isEmpty = !d.health && !d.alcohol && d.workout === null && !d.meals &&
+            !d.sleepHours && !d.sleepQuality && d.hydration === null && !d.stress &&
+            !d.steps && !d.skipTag && !d.note;
+
+          if (isEmpty) {
+            delete state.entries[state.selectedKey];
+          } else {
+            state.entries[state.selectedKey] = d;
+          }
+
+          saveEntries();
+          closeEntry();
+          switchView(state.view);
+          showToast(isEmpty ? 'Day cleared' : 'Saved offline');
+        }
+
+        function bindToggleGroup(containerId, fieldName, parserFn) {
+          var box = $(containerId);
+          if (!box) return;
+          var btns = box.querySelectorAll('.seg-btn');
+          for (var i = 0; i < btns.length; i++) {
+            (function (btn) {
+              btn.addEventListener('click', function () {
+                var rawVal = btn.getAttribute('data-val');
+                var parsed = parserFn ? parserFn(rawVal) : rawVal;
+                state.draft[fieldName] = (state.draft[fieldName] === parsed) ? (typeof parsed === 'string' ? '' : null) : parsed;
+                syncDraftUI();
+              });
+            })(btns[i]);
+          }
+        }
+
+        bindToggleGroup('segHealth', 'health', Number);
+        bindToggleGroup('segAlcohol', 'alcohol', String);
+        bindToggleGroup('segWorkout', 'workout', function (v) { return v === 'true'; });
+        bindToggleGroup('segWorkoutType', 'workoutType', String);
+        bindToggleGroup('segWorkoutMins', 'workoutMins', Number);
+        bindToggleGroup('segMeals', 'meals', String);
+        bindToggleGroup('segMealQuality', 'mealQuality', String);
+        bindToggleGroup('segSleepHours', 'sleepHours', Number);
+        bindToggleGroup('segSleepQuality', 'sleepQuality', Number);
+        bindToggleGroup('segHydration', 'hydration', function (v) { return v === 'true'; });
+        bindToggleGroup('segStress', 'stress', Number);
+        bindToggleGroup('segSteps', 'steps', String);
+        bindToggleGroup('segSkipTag', 'skipTag', String);
+
+        $('btnCopyYesterday').addEventListener('click', function () {
+          if (!state.selectedKey) return;
+          var yKey = shiftKey(state.selectedKey, -1);
+          var prev = state.entries[yKey];
+          if (!prev) {
+            showToast('No entry logged yesterday');
+            return;
+          }
+          state.draft = normalizeEntry(prev);
+          state.draft.note = '';
           syncDraftUI();
+          showToast('Copied yesterday');
         });
-      });
 
-      document.querySelectorAll('[data-meal]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const m = btn.dataset.meal;
-          state.draft.meals = state.draft.meals === m ? null : m;
-          syncDraftUI();
-        });
-      });
-
-      $('btnSaveDay').addEventListener('click', saveEntry);
-      $('btnClearDay').addEventListener('click', () => {
-        if (state.selectedKey) {
+        $('btnSaveDay').addEventListener('click', saveCurrentEntry);
+        $('btnClearDay').addEventListener('click', function () {
+          if (!state.selectedKey) return;
           delete state.entries[state.selectedKey];
           saveEntries();
           closeEntry();
+          switchView(state.view);
           showToast('Day cleared');
+        });
+        $('btnCloseEntry').addEventListener('click', closeEntry);
+        $('entryOverlay').addEventListener('click', function (ev) {
+          if (ev.target === $('entryOverlay')) closeEntry();
+        });
+
+        /* ====================================================================
+           Backup, Import & Theme Events
+           ==================================================================== */
+        function markBackedUp() {
+          var stamp = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+          try {
+            localStorage.setItem(BACKUP_KEY, stamp);
+          } catch (e) {}
+          updateBackupLabel();
         }
-      });
 
-      // Settings Modal
-      $('btnSettings').addEventListener('click', () => $('settingsOverlay').classList.remove('hidden'));
-      $('btnCloseSettings').addEventListener('click', () => $('settingsOverlay').classList.add('hidden'));
-      $('settingsOverlay').addEventListener('click', (e) => {
-        if (e.target === $('settingsOverlay')) $('settingsOverlay').classList.add('hidden');
-      });
+        function exportJson() {
+          var data = JSON.stringify(state.entries, null, 2);
+          try {
+            var blob = new Blob([data], { type: 'application/json' });
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url;
+            a.download = 'healthcal-backup-' + todayKey + '.json';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            markBackedUp();
+            showToast('JSON exported');
+          } catch (e) {
+            copyJson();
+          }
+        }
 
-      $('btnExport').addEventListener('click', exportJsonFile);
-      $('btnCopyJson').addEventListener('click', copyJsonFallback);
-      $('inputImportFile').addEventListener('change', (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        const r = new FileReader();
-        r.onload = (ev) => importJsonText(ev.target.result);
-        r.readAsText(file);
-        e.target.value = '';
-      });
-      $('btnImportPaste').addEventListener('click', () => {
-        const text = $('pasteJsonInput').value.trim();
-        if (!text) return showToast('Paste JSON text first');
-        importJsonText(text);
-      });
+        function copyJson() {
+          var data = JSON.stringify(state.entries, null, 2);
+          var ta = document.createElement('textarea');
+          ta.value = data;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            markBackedUp();
+            showToast('Copied to clipboard');
+          } catch (e) {
+            showToast('Copy failed');
+          }
+          document.body.removeChild(ta);
+        }
 
-      // Clear All Confirmation Modal
-      $('btnOpenConfirmClear').addEventListener('click', () => {
-        $('settingsOverlay').classList.add('hidden');
-        $('confirmOverlay').classList.remove('hidden');
-      });
-      $('btnCancelClear').addEventListener('click', () => $('confirmOverlay').classList.add('hidden'));
-      $('confirmOverlay').addEventListener('click', (e) => {
-        if (e.target === $('confirmOverlay')) $('confirmOverlay').classList.add('hidden');
-      });
-      $('btnConfirmClear').addEventListener('click', () => {
-        state.entries = {};
-        saveEntries();
-        $('confirmOverlay').classList.add('hidden');
+        function mergeJsonString(text) {
+          try {
+            var parsed = JSON.parse(text);
+            if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+              throw new Error('Invalid');
+            }
+            var keys = Object.keys(parsed);
+            for (var i = 0; i < keys.length; i++) {
+              var norm = normalizeEntry(parsed[keys[i]]);
+              if (norm) state.entries[keys[i]] = norm;
+            }
+            saveEntries();
+            $('pasteJsonInput').value = '';
+            $('settingsOverlay').classList.add('hidden');
+            switchView(state.view);
+            showToast('Backup merged');
+          } catch (e) {
+            showToast('Invalid JSON backup');
+          }
+        }
+
+        $('tabCalendar').addEventListener('click', function () { switchView('calendar'); });
+        $('tabHeatmap').addEventListener('click', function () { switchView('heatmap'); });
+        $('tabInsights').addEventListener('click', function () { switchView('insights'); });
+
+        $('btnPrevMonth').addEventListener('click', function () {
+          state.month--;
+          if (state.month < 0) { state.month = 11; state.year--; }
+          renderCalendar();
+        });
+
+        $('btnNextMonth').addEventListener('click', function () {
+          state.month++;
+          if (state.month > 11) { state.month = 0; state.year++; }
+          renderCalendar();
+        });
+
+        $('btnToday').addEventListener('click', function () {
+          state.year = now.getFullYear();
+          state.month = now.getMonth();
+          renderCalendar();
+        });
+
+        $('fabToday').addEventListener('click', function () {
+          state.year = now.getFullYear();
+          state.month = now.getMonth();
+          openEntry(todayKey);
+        });
+
+        var calFilters = document.querySelectorAll('.cal-filter');
+        for (var cf = 0; cf < calFilters.length; cf++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              state.filter = btn.getAttribute('data-filter');
+              renderCalendar();
+            });
+          })(calFilters[cf]);
+        }
+
+        var yearPills = document.querySelectorAll('.year-pill');
+        for (var yp = 0; yp < yearPills.length; yp++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              state.hmYear = Number(btn.getAttribute('data-year'));
+              renderHeatmap();
+            });
+          })(yearPills[yp]);
+        }
+
+        var hmMetrics = document.querySelectorAll('.hm-metric');
+        for (var hm = 0; hm < hmMetrics.length; hm++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              state.hmMetric = btn.getAttribute('data-hmetric');
+              renderHeatmap();
+            });
+          })(hmMetrics[hm]);
+        }
+
+        $('btnHmEditDay').addEventListener('click', function () {
+          if (state.hmInspectedKey) openEntry(state.hmInspectedKey);
+        });
+
+        var simBtns = document.querySelectorAll('.sim-btn');
+        for (var sb = 0; sb < simBtns.length; sb++) {
+          (function (btn) {
+            btn.addEventListener('click', function () {
+              var prop = btn.getAttribute('data-sim');
+              var val = Number(btn.getAttribute('data-val'));
+              state.sim[prop] = val;
+              renderInsightsTab();
+            });
+          })(simBtns[sb]);
+        }
+
+        $('btnTheme').addEventListener('click', toggleTheme);
+        $('btnThemeSettings').addEventListener('click', toggleTheme);
+
+        $('btnSettings').addEventListener('click', function () {
+          updateBackupLabel();
+          $('settingsOverlay').classList.remove('hidden');
+        });
+        $('btnCloseSettings').addEventListener('click', function () {
+          $('settingsOverlay').classList.add('hidden');
+        });
+        $('settingsOverlay').addEventListener('click', function (ev) {
+          if (ev.target === $('settingsOverlay')) $('settingsOverlay').classList.add('hidden');
+        });
+
+        $('btnExportJson').addEventListener('click', exportJson);
+        $('btnCopyJson').addEventListener('click', copyJson);
+
+        $('fileImportInput').addEventListener('change', function (ev) {
+          var file = ev.target.files && ev.target.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function () {
+            mergeJsonString(String(reader.result || ''));
+          };
+          reader.readAsText(file);
+        });
+
+        $('btnImportPaste').addEventListener('click', function () {
+          mergeJsonString($('pasteJsonInput').value);
+        });
+
+        $('btnAskReset').addEventListener('click', function () {
+          $('settingsOverlay').classList.add('hidden');
+          $('confirmOverlay').classList.remove('hidden');
+        });
+        $('btnCancelReset').addEventListener('click', function () {
+          $('confirmOverlay').classList.add('hidden');
+        });
+        $('btnConfirmReset').addEventListener('click', function () {
+          state.entries = {};
+          saveEntries();
+          $('confirmOverlay').classList.add('hidden');
+          switchView(state.view);
+          showToast('All data cleared');
+        });
+
+        $('btnDismissHint').addEventListener('click', function () {
+          try {
+            localStorage.setItem(HINT_KEY, '1');
+          } catch (e) {}
+          $('hintBanner').classList.add('hidden');
+        });
+
+        initTheme();
         renderCalendar();
-        showToast('All data cleared');
-      });
+      }
 
-      // Init
-      initTheme();
-      renderCalendar();
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', function () {
+          try { startApp(); } catch (err) { console.error(err); }
+        });
+      } else {
+        try { startApp(); } catch (err) { console.error(err); }
+      }
     })();
   </script>
 </body>
